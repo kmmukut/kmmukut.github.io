@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /admin
 Allow: /
 
-Sitemap: https://kmmukut.codebase.win/sitemap.xml
+Sitemap: https://kmmukut.github.io/sitemap.xml
