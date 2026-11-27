@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kmmukut.github.io/</loc></url>
+  <url><loc>https://kmmukut.github.io/blog</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/hello-world</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/tag/scientific-computing</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/tag/site-notes</loc></url>
   <url><loc>https://kmmukut.github.io/contact</loc></url>
   <url><loc>https://kmmukut.github.io/cv</loc></url>
   <url><loc>https://kmmukut.github.io/dissertation</loc></url>

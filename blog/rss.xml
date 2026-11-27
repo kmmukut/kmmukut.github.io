@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Khaled Mosharraf Mukut: Blog</title>
+    <link>https://kmmukut.github.io/blog</link>
+    <atom:link href="https://kmmukut.github.io/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Notes on research, scientific tools, and the occasional personal post.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Hello, world: what this blog is for</title>
+      <link>https://kmmukut.github.io/blog/hello-world</link>
+      <guid isPermaLink="true">https://kmmukut.github.io/blog/hello-world</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A first post: what I plan to write about here, and a quick tour of what a post can hold: equations, code, figures and footnotes.</description>
+      <category domain="https://kmmukut.github.io/blog/tag/site-notes">Site notes</category>
+      <category domain="https://kmmukut.github.io/blog/tag/scientific-computing">Scientific computing</category>
+    </item>
+  </channel>
+</rss>
