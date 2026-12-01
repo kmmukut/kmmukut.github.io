@@ -6,6 +6,16 @@
     <atom:link href="https://kmmukut.github.io/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Notes on research, scientific tools, and the occasional personal post.</description>
     <language>en</language>
-
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How soot is born: my dissertation, from the molecule up</title>
+      <link>https://kmmukut.github.io/blog/how-soot-is-born</link>
+      <guid isPermaLink="true">https://kmmukut.github.io/blog/how-soot-is-born</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Soot starts as a gas and becomes a solid in a fraction of a microsecond, far too fast and too small to watch. My Ph.D. rebuilt that moment atom by atom, then measured what came out. Here is what we found, why it was hard, and why it matters.</description>
+      <category domain="https://kmmukut.github.io/blog/tag/research">Research</category>
+      <category domain="https://kmmukut.github.io/blog/tag/soot">Soot</category>
+      <category domain="https://kmmukut.github.io/blog/tag/molecular-dynamics">Molecular dynamics</category>
+    </item>
   </channel>
 </rss>

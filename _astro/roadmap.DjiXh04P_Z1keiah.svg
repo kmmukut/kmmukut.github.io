@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 492" width="520" height="492" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">How the dissertation fits together</title>
+<desc id="d">A vertical sequence: the simulations (method), then Chapter 2 reading the simulations with MAFIA-MD, Chapter 3 on where the gas ends, Chapter 4 on what is inside the particles, Chapter 5 on how they grow, and Chapter 6 on how porous they are.</desc>
+<rect width="520" height="492" fill="#ffffff"/>
+<line x1="122" y1="36" x2="122" y2="436" stroke="#d9d9d4" stroke-width="2"/>
+<text x="102.0" y="42.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">METHOD</text>
+<circle cx="122" cy="36" r="7" fill="#ffffff" stroke="#111315" stroke-width="1.6"/>
+<text x="144.0" y="43.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Simulate</text>
+<text x="144.0" y="68.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Reactive molecular dynamics</text>
+<text x="102.0" y="122.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">CHAPTER 2</text>
+<circle cx="122" cy="116" r="7" fill="#7a0019"/>
+<text x="144.0" y="123.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Read the simulations</text>
+<text x="144.0" y="148.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">MAFIA-MD: rings, chemistry, fringes</text>
+<text x="102.0" y="202.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">CHAPTER 3</text>
+<circle cx="122" cy="196" r="7" fill="#7a0019"/>
+<text x="144.0" y="203.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Where does the gas end?</text>
+<text x="144.0" y="228.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Small molecules build the particles</text>
+<text x="102.0" y="282.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">CHAPTER 4</text>
+<circle cx="122" cy="276" r="7" fill="#7a0019"/>
+<text x="144.0" y="283.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">What is inside?</text>
+<text x="144.0" y="308.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Two types; a core and a shell</text>
+<text x="102.0" y="362.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">CHAPTER 5</text>
+<circle cx="122" cy="356" r="7" fill="#7a0019"/>
+<text x="144.0" y="363.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">How do they grow?</text>
+<text x="144.0" y="388.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Shape changes first, then chemistry</text>
+<text x="102.0" y="442.0" font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">CHAPTER 6</text>
+<circle cx="122" cy="436" r="7" fill="#7a0019"/>
+<text x="144.0" y="443.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">How porous are they?</text>
+<text x="144.0" y="468.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Tunnels, pockets and sealed voids</text>
+</svg>

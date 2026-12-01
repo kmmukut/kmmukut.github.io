@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kmmukut.github.io/</loc></url>
   <url><loc>https://kmmukut.github.io/blog</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/how-soot-is-born</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/tag/molecular-dynamics</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/tag/research</loc></url>
+  <url><loc>https://kmmukut.github.io/blog/tag/soot</loc></url>
   <url><loc>https://kmmukut.github.io/contact</loc></url>
   <url><loc>https://kmmukut.github.io/cv</loc></url>
   <url><loc>https://kmmukut.github.io/dissertation</loc></url>

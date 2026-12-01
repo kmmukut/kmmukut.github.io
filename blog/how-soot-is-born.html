@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How soot is born: my dissertation, from the molecule up | Khaled Mosharraf Mukut</title><meta name="description" content="Soot starts as a gas and becomes a solid in a fraction of a microsecond, far too fast and too small to watch. My Ph.D. rebuilt that moment atom by atom, then measured what came out. Here is what we found, why it was hard, and why it matters."><link rel="canonical" href="https://kmmukut.github.io/blog/how-soot-is-born"><meta property="og:type" content="website"><meta property="og:title" content="How soot is born: my dissertation, from the molecule up | Khaled Mosharraf Mukut"><meta property="og:description" content="Soot starts as a gas and becomes a solid in a fraction of a microsecond, far too fast and too small to watch. My Ph.D. rebuilt that moment atom by atom, then measured what came out. Here is what we found, why it was hard, and why it matters."><meta property="og:url" content="https://kmmukut.github.io/blog/how-soot-is-born"><link rel="sitemap" href="/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Blog: Khaled Mosharraf Mukut" href="/blog/rss.xml"><link rel="preload" href="/fonts/newsreader-var-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/_astro/_slug_.BCYFacSy.css"><link rel="stylesheet" href="/_astro/Base.D1h3prMg.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><a class="brand" href="/">K. M. Mukut</a><nav class="main" aria-label="Main"><a href="/research">Research</a><a href="/publications">Publications</a><a href="/software">Software</a><a href="/cv">CV</a><a href="/photography">Photography</a><a href="/news">News</a><a href="/blog">Blog</a><a href="/contact">Contact</a></nav></header><main id="main"><article class="wrap post" data-astro-cid-zg7dkzxc><header class="head" data-astro-cid-zg7dkzxc><div class="mono" data-astro-cid-zg7dkzxc><a class="up" href="/blog" data-astro-cid-zg7dkzxc>Blog</a> · <time datetime="2026-12-01" data-astro-cid-zg7dkzxc>December 1, 2026</time> · 22 min read</div><h1 class="page-title" data-astro-cid-zg7dkzxc>How soot is born: my dissertation, from the molecule up</h1><p class="lede" data-astro-cid-zg7dkzxc>Soot starts as a gas and becomes a solid in a fraction of a microsecond, far too fast and too small to watch. My Ph.D. rebuilt that moment atom by atom, then measured what came out. Here is what we found, why it was hard, and why it matters.</p><div class="tags mono" data-astro-cid-zg7dkzxc><a href="/blog/tag/research" data-astro-cid-zg7dkzxc>Research</a> · <a href="/blog/tag/soot" data-astro-cid-zg7dkzxc>Soot</a> · <a href="/blog/tag/molecular-dynamics" data-astro-cid-zg7dkzxc>Molecular dynamics</a></div></header><div class="prose" data-astro-cid-zg7dkzxc><p>Light a candle and hold a cold spoon above the flame. Within seconds the spoon turns black. That film is soot: carbon nanoparticles left behind when fuel does not burn completely. Seconds earlier, the same carbon was part of an invisible gas. Somewhere in the flame, in a fraction of a microsecond, gas molecules came together and became a solid.</p>
+<p>How that happens is one of the oldest open questions in combustion science. My Ph.D. dissertation at Marquette University, <em>Fundamental Exploration of Soot Formation and Morphology from a Molecular Modeling Perspective</em> (2025, advised by Dr. Somesh Roy), tackles it by rebuilding the moment in a computer, one atom at a time, and then measuring everything about the particles that come out: their chemistry, their shape, what they look like inside, and how much empty space they hold.</p>
+<p>This post walks through the whole thing: why it matters, why it is hard, what each chapter did, and what is new. It is written for curious readers and for researchers, so the numbers are there for anyone who wants them.</p>
+<p><strong>In this post</strong></p>
+<ul>
+<li><a href="#why-soot-matters">Why soot matters</a></li>
+<li><a href="#the-least-understood-step">The least understood step</a></li>
+<li><a href="#why-it-is-so-hard-to-see">Why it is so hard to see</a></li>
+<li><a href="#building-soot-in-a-computer">Building soot in a computer</a></li>
+<li><a href="#chapter-2-a-tool-to-read-the-simulations">Chapter 2: a tool to read the simulations</a></li>
+<li><a href="#chapter-3-where-does-the-gas-end">Chapter 3: where does the gas end?</a></li>
+<li><a href="#chapter-4-what-is-inside-a-newborn-particle">Chapter 4: what is inside a newborn particle?</a></li>
+<li><a href="#chapter-5-shape-first-then-chemistry">Chapter 5: shape first, then chemistry</a></li>
+<li><a href="#chapter-6-sponges-not-marbles">Chapter 6: sponges, not marbles</a></li>
+<li><a href="#what-is-new">What is new</a></li>
+<li><a href="#limits-and-what-comes-next">Limits, and what comes next</a></li>
+<li><a href="#read-more">Read more</a></li>
+</ul>
+<h2 id="why-soot-matters">Why soot matters</h2>
+<p>Soot, also called black carbon, is made in engines, coal-fired power plants, wildfires and home heating. Most of the particles are smaller than 100 nanometers, about a thousandth of the width of a human hair, and that small size is exactly what makes them a problem.</p>
+<p><strong>For health,</strong> small means deep. Soot particles travel past the nose and throat into the deepest parts of the lungs. Exposure has been linked to respiratory problems, cardiovascular disease and higher mortality, and the risk is greatest in crowded cities.</p>
+<p><strong>For climate,</strong> soot is unusually effective. Being black, it absorbs sunlight and heats the air around it directly. When it settles on snow and polar ice, it darkens the surface so that it absorbs more sunlight and melts faster.</p>
+<p>To cut soot, engineers need models that predict how much forms in a given engine or burner, and what it will be like: how big, how dense, how reactive. Those predictions are only as good as our picture of how soot forms in the first place.</p>
+<h2 id="the-least-understood-step">The least understood step</h2>
+<p>Soot forms in stages, and each one is a field of research in itself.</p>
+<figure class="fig narrow"><img alt="Diagram of five stages from top to bottom: fuel breaks down into precursor molecules; inception, highlighted as the focus of this dissertation; surface growth; coagulation and aggregation; and oxidation" loading="lazy" decoding="async" width="640" height="647" src="/_astro/soot-stages.DyHDhyMq_muCt.svg"><figcaption>The stages of soot formation. This dissertation is about the second one, inception, where the first solid particles appear. Diagram drawn for this post.</figcaption></figure>
+<p>Fuel first breaks down into small molecules, which build up into larger ring-shaped ones called polycyclic aromatic hydrocarbons, or PAHs. These are the precursors. Then comes <strong>inception</strong>: precursor molecules come together into the first solid particles. The new particles grow by picking up material from the surrounding gas, collide and stick into chains and clusters, and are partly burned away again by oxygen.</p>
+<p>Inception is the step we understand least, and the one everything else rests on. Engineering models of soot, the kind used to design engines, have to start from <em>some</em> picture of a newborn particle, and to keep the problem manageable most of them assume a simple one: a sphere, of fixed size and fixed density, grown by a single simplified set of reactions (the best known is called HACA, short for hydrogen abstraction, carbon addition). Many also start from a predefined “seed” particle and ignore how its shape and internal structure change as it grows.</p>
+<p>Images from electron microscopes suggest real young particles are nothing so tidy. They are neither compact spheres nor loose stacks of PAHs, but irregular objects with internal voids and curved carbon layers. When a model gets the newborn particle wrong, the error spreads: into how many particles it predicts for a given mass, how fast they grow and burn, and how they scatter and absorb light.</p>
+<h2 id="why-it-is-so-hard-to-see">Why it is so hard to see</h2>
+<p>The obvious answer is to look. The problem is scale.</p>
+<figure class="fig narrow"><img alt="Two logarithmic scales. Length, from 0.1 to 100 nanometers: average cavity sizes of 0.3 to 0.9 nm, a type 2 particle radius of gyration of about 1.5 nm, the 7.5 nm simulation box, and soot in exhaust under 100 nm. Time, from 0.1 femtoseconds to 1 microsecond: a 0.25 fs simulation time step, chains forming at 0.05 ns, the first rings at 0.3 ns, the end of a run at 10 ns, and inception in a flame taking under a microsecond" loading="lazy" decoding="async" width="640" height="640" src="/_astro/scales.Buettj1n_Z1acqHm.svg"><figcaption>How small and how fast. The particles studied here are a few nanometers across, and the events that make them take billionths of a second. The times are from one simulation at 1500 K (Chapter 3). Diagram drawn for this post.</figcaption></figure>
+<p>Inception happens on timescales well below a microsecond, in particles a few nanometers across, inside a flame at well over a thousand degrees. Most flame diagnostics cannot resolve events that fast and that small. As a result, many of the suspected key players, such as five- and seven-membered carbon rings, short-lived “resonance-stabilized” radicals and curved carbon layers, are only ever inferred indirectly, from what is left afterwards.</p>
+<p>So instead of watching a flame, I built one in a computer.</p>
+<h2 id="building-soot-in-a-computer">Building soot in a computer</h2>
+<p>The method is <strong>reactive molecular dynamics</strong> (RMD). You place molecules in a box, give them a temperature, and let the computer work out how every atom moves under the forces between them, step by step, using Newton’s laws. What makes it <em>reactive</em> is the force field: ReaxFF, which updates the bonds between atoms at every step based on their local chemical environment. Bonds can break and form as atoms collide, so chemistry happens on its own. Nobody tells the simulation which reactions to run.</p>
+<p>The system I studied is <strong>acetylene pyrolysis</strong>: acetylene (C₂H₂), one of the small molecules widely seen as a starting point on the road to PAHs and soot, heated without oxygen until it turns into carbon. Without oxygen there is no burning, so the simulation isolates the formation chemistry.</p>
+<ul>
+<li>Each simulation started with 1,000 acetylene molecules placed at random in a cube 7.5 nanometers on a side, with periodic boundaries, so the box behaves like a small piece of a larger gas.</li>
+<li>Temperature was held fixed at 1350, 1500, 1650 or 1800 K, a range typical of flow reactors and laminar flames.</li>
+<li>Each run lasted up to 10 nanoseconds in time steps of a quarter of a femtosecond. That is about forty million steps per run.</li>
+<li>Each temperature was run at least five times from different random starting states, so the results do not hang on one lucky draw: 24 simulations in total, run with the open-source code LAMMPS.</li>
+</ul>
+<figure class="fig wide"><img alt="Six snapshots of a simulation box: scattered acetylene molecules, then linear chains, then rings, then a growing tangled cluster of carbon and hydrogen atoms" loading="lazy" decoding="async" width="1840" height="1241" src="/_astro/fig-4-2.CVOoPir9_zw6EK.webp"><figcaption>A soot particle forming in a simulation at 1650 K. Acetylene (A) links into chains (B), the chains curl into rings (C), and a cluster forms and keeps growing by surface reactions and internal reorganization (D–F). Carbon is black, hydrogen red. Dissertation, Figure 4.2.</figcaption></figure>
+<p>The pictures are striking, but they are the easy part. A simulation produces millions of atomic positions. The real work is turning them into chemistry and shape: which atoms form rings, how many and of what size, where they sit inside a particle, how dense it is, how rough its surface is, and how all of that changes as it grows. Each chapter of the dissertation adds one piece of that.</p>
+<figure class="fig narrow"><img alt="A vertical roadmap: the method, simulating with reactive molecular dynamics; Chapter 2, reading the simulations with MAFIA-MD; Chapter 3, where the gas ends; Chapter 4, what is inside; Chapter 5, how the particles grow; Chapter 6, how porous they are" loading="lazy" decoding="async" width="640" height="606" src="/_astro/roadmap.DjiXh04P_Z1keiah.svg"><figcaption>How the dissertation fits together. Diagram drawn for this post.</figcaption></figure>
+<p>Chapters 2, 4, 5 and 6 are published as journal papers, and Chapter 3 as a conference paper; links are at the end.</p>
+<h2 id="chapter-2-a-tool-to-read-the-simulations">Chapter 2: a tool to read the simulations</h2>
+<p>The first obstacle was practical. Reactive simulations write two kinds of output: the positions of the atoms over time (the trajectory), and the bonds between them. The bond files are huge. A tenth of a nanosecond of a 6,000-atom acetylene simulation at 1500 K can produce a bond file of about 5 GB, next to a trajectory of about 300 MB. Multiply that by dozens of long runs, and the bond files become the bottleneck.</p>
+<p>So I wrote <strong>MAFIA-MD</strong> (Molecular Arrangement and Fringe Identification and Analysis from Molecular Dynamics), a Python tool that works from the smaller trajectory files alone. It does three things.</p>
+<p><strong>It finds rings.</strong> Rings matter because ring structures, especially the stable aromatic ones, are thought to be the key to how soot starts and grows. MAFIA-MD treats the carbon atoms in each snapshot as a network. Any two carbons within a bond-length window are linked, which turns a cloud of points into a graph. A classic graph algorithm (Johnson’s algorithm for finding cycles) then finds every closed loop, and MAFIA-MD keeps the five-, six- and seven-membered rings.</p>
+<p>Searching a large, tangled cluster for loops gets slow quickly, so the tool splits the box into smaller pieces and searches each one. The catch is that a ring sitting on a boundary between pieces would be missed. MAFIA-MD therefore makes the pieces <em>overlap</em>, by 8 Å, comfortably wider than the largest of these rings, and removes the duplicates afterwards by tracking each atom’s global index. A built-in “sanity check” mode analyzes the whole domain without splitting it, so the two answers can be compared.</p>
+<p><strong>It works out the chemistry.</strong> Using a structure-conversion algorithm from the literature, MAFIA-MD works out bond orders from the atom positions and exports every molecule in standard chemical formats (SMILES and SDF, via the open-source RDKit library). That separates truly aromatic rings from other ring structures, and gives the carbon-to-hydrogen (C/H) ratio and the share of carbon in rings versus chains.</p>
+<p><strong>It measures “fringes”.</strong> When soot is imaged with a high-resolution transmission electron microscope (HRTEM), stacked carbon layers show up as fringes: short dark lines whose length, spacing and curvature say a lot about how reactive the soot is. Short fringes have more exposed edges, and wider spacing lets oxygen in, so both mean more reactive soot.</p>
+<figure class="fig"><img alt="An electron microscope image of soot with fringes extracted by image processing, and four sketches showing short or long fringes with narrow or wide spacing and low or high curvature" loading="lazy" decoding="async" width="1360" height="707" src="/_astro/fig-2-2.BnAvTJ5V_1moY2r.webp"><figcaption>How fringes are read from a microscope image of soot, and the features that describe them: length, spacing and tortuosity (curvature). Dissertation, Figure 2.2.</figcaption></figure>
+<p>MAFIA-MD finds the same thing in a simulation: two rings count as part of a fringe if their centers are 3 to 6 Å apart and they lie parallel to within 10°. The result is a fringe-spacing histogram that can be compared directly with microscope measurements, giving simulations and experiments a shared yardstick.</p>
+<p>The tool has a graphical interface, runs on Windows, Linux and macOS, and processes large batches of files at once. Ring finding takes about two thirds of the run time, and because the overlapping pieces are independent, that part is ready to be parallelized. MAFIA-MD is <a href="https://doi.org/10.1016/j.cpc.2022.108325">published in Computer Physics Communications</a> and <a href="https://github.com/kmmukut/MAFIA-MD">open source on GitHub</a>, and the rest of the dissertation is built on it.</p>
+<h2 id="chapter-3-where-does-the-gas-end">Chapter 3: where does the gas end?</h2>
+<p>With a way to read the simulations, the first question was a basic one: at what point does a cluster of molecules stop being “gas” and start being “particle”?</p>
+<p>Chapter 3 follows a single simulation of 1,000 acetylene molecules at 1500 K for 3 nanoseconds. Three stages appear clearly:</p>
+<ol>
+<li><strong>Chains</strong> (around 0.05 ns). Acetylene molecules link into linear chains.</li>
+<li><strong>Rings</strong> (around 0.3 ns). The chains curl up into the first ring structures.</li>
+<li><strong>Growth</strong> (from about 0.4 ns). The clusters keep growing as more molecules condense onto their surfaces, shedding hydrogen and gaining carbon.</li>
+</ol>
+<p>As the particles grow, their character changes. The <strong>atomic fractal dimension</strong>, a measure of how space-filling a cluster is (about 1 for a thin chain, 3 for a solid ball), rises from below 1.5 in the smallest clusters to about 2.8 in the heaviest ones. <strong>Packing density</strong>, how tightly packed a cluster is compared with fully dense soot material, rises with it.</p>
+<figure class="fig"><img alt="Two scatter plots against molecular weight: atomic fractal dimension rising from about 1.2 to 2.8, and packing density rising, with renderings showing small chain-like clusters and a large compact one" loading="lazy" decoding="async" width="1360" height="767" src="/_astro/fig-3-3.0ca_ax3z_bqcRk.webp"><figcaption>As clusters get heavier they change from open, chain-like structures to compact, nearly spherical ones. Left: atomic fractal dimension. Right: packing density, with example clusters. Dissertation, Figure 3.3.</figcaption></figure>
+<p>Two more findings came out of this chapter:</p>
+<ul>
+<li><strong>Small molecules are the building blocks.</strong> Throughout the run, the gas is dominated by small molecules with roughly 20 carbon atoms or fewer and molar masses up to about 240 g/mol. Larger molecules appear now and then, but they are rare and short-lived: they either break apart again or get absorbed by a growing particle. That gap, between abundant small molecules and rare transient large ones, suggests where the line between gas and particle lies, and points to the small molecules and radicals as the material soot is built from.</li>
+<li><strong>Odd-sized rings matter early.</strong> The numbers of five- and seven-membered rings rise first, and later they convert into the more stable six-membered rings. That fits recent proposals that five-membered rings play an important part in the middle stages of inception.</li>
+</ul>
+<p>The chapter also gave the first glimpse of a structure the next chapter would pin down: rings gathered near the middle of the particle, with chain-like branches on the outside.</p>
+<h2 id="chapter-4-what-is-inside-a-newborn-particle">Chapter 4: what is inside a newborn particle?</h2>
+<p>Chapter 4 scales everything up: all 24 simulations at four temperatures, sampled every 0.05 ns. Any cluster with at least 20 carbon atoms and at least one ring counted as an incipient particle. That gave <strong>3,324 particles</strong>, ranging from 65 to 1,503 carbon atoms.</p>
+<p><strong>Two kinds of particle.</strong> We described every particle by its chemistry and shape and then asked a clustering algorithm (k-means) to sort them, without knowing in advance how many kinds there would be. Two groups fitted best, and when we mapped the data in two dimensions (with a method called t-SNE), they separated cleanly. Remarkably, the two groups split almost entirely by size: smaller particles, with about 65 to 818 carbon atoms, behave one way; larger ones, with about 759 to 1,503, behave another. We called them <strong>type 1</strong> (670 particles) and <strong>type 2</strong> (2,654 particles): the early and late stages of a newborn particle. The carbon count turned out to be a good, simple marker for telling them apart.</p>
+<figure class="fig"><img alt="A t-SNE map in which the particles fall into two groups, labeled by carbon count (65 to 818 and 759 to 1503), above example particles of each type showing ring carbon in black and non-ring carbon in purple" loading="lazy" decoding="async" width="1360" height="1581" src="/_astro/fig-4-4.DGHbU6WG_4ATlF.webp"><figcaption>The 3,324 simulated particles fall into two groups. Below the map, examples of each type: ring (cyclic) carbon in black, non-ring carbon in purple. Dissertation, Figure 4.4.</figcaption></figure>
+<p><strong>Do the simulated particles look like real ones?</strong> Before reading too much into them, we checked them against experiments. Their mean density came out at 1.53 ± 0.08 g/cm³, against 1.51 g/cm³ measured for young soot. Their C/H ratios fall between the limits for the two families of PAHs (compact “peri-condensed” and more open “cata-condensed”), and larger clusters lie closer to the open limit, suggesting that a good share of their carbon is <em>not</em> in aromatic rings.</p>
+<p><strong>Looking inside.</strong> To compare particles of different sizes, we scaled each one by its radius of gyration (a standard measure of size) and cut it into thin spherical shells, like the layers of an onion. Then we measured, shell by shell, how dense it is, its C/H ratio, and how much of its carbon sits in rings or chains.</p>
+<figure class="fig"><img alt="Four line plots against normalized distance from the center of the particle, for type 1 in red and type 2 in blue: density, C/H ratio, ring carbon and non-ring carbon, with a grey band between 0.5 and 0.6 of the radius of gyration" loading="lazy" decoding="async" width="1360" height="1014" src="/_astro/fig-4-9.BR_1hvXf_1aIPCu.webp"><figcaption>Inside the particles, from the center outwards: (a) density, (b) C/H ratio, (c) ring carbon and (d) non-ring carbon. In type 2 particles (blue), the first three all dip at about half the radius of gyration and level off up to about 0.6: the boundary between core and shell. Dissertation, Figure 4.9.</figcaption></figure>
+<p>The two types look completely different inside.</p>
+<ul>
+<li>In <strong>type 1</strong> particles, the middle is dominated by <em>non-ring</em> carbon, and density simply falls off from the center. There is a small dense region, out to about 40 % of the radius of gyration, but no distinct core.</li>
+<li>In <strong>type 2</strong> particles, the middle is dominated by <em>rings</em>. Density, C/H ratio and ring carbon all peak near the center (the local C/H ratio reaches about 1.7 times the particle’s average), dip to a minimum at about half the radius of gyration, level off up to about 60 %, and then fall away.</li>
+</ul>
+<p>That pattern is a <strong>core and a shell</strong>. The core is a cross-linked, disordered network of rings. The shell around it holds ring molecules arranged more like stacked sheets, with chain-like branches at the surface.</p>
+<figure class="fig side"><img alt="Diagram of a simulated particle with a disordered central core of ring carbon and an ordered outer shell, with the core radius, shell thickness and radius of gyration marked" loading="lazy" decoding="async" width="640" height="497" src="/_astro/fig-4-10.CqpVSG4z_dLq9L.webp"><figcaption>The core and shell of a type 2 particle: a disordered core of cross-linked rings, and a more ordered outer shell. Dissertation, Figure 4.10.</figcaption></figure>
+<p>Mature soot is known to have a core–shell structure. What this chapter shows is that the structure is already taking shape at the very start, in particles only a few nanometers across, and only once a particle passes from type 1 to type 2. The core size we found, 0.5 to 0.6 of the radius of gyration, is consistent with the 0.5 to 0.75 suggested by independent lattice Monte Carlo simulations. Over the range we studied, from 1350 to 1800 K, the internal structure showed no clear sensitivity to temperature.</p>
+<figure class="fig narrow"><img alt="Schematic comparison: a loose, sprawling type 1 particle of mostly non-ring carbon with a few rings, and a compact type 2 particle with a dense core of linked rings, marked by a dashed circle, and a shell of layered sheets" loading="lazy" decoding="async" width="640" height="389" src="/_astro/particle-types.2Xj8VPad_Z5hanl.svg"><figcaption>Type 1 and type 2 at a glance. A schematic, not a simulation snapshot. Diagram drawn for this post.</figcaption></figure>
+<h2 id="chapter-5-shape-first-then-chemistry">Chapter 5: shape first, then chemistry</h2>
+<p>Chapter 5 asks how a particle’s properties change as it grows, and how those properties relate to one another. For every particle we measured its mass and number of atoms, its volume and surface area (defined by where a small probe sphere can reach, computed with a tool called MSMS), its radius of gyration, fractal dimension and density, and its counts of five-, six- and seven-membered rings. Then we tested which properties rise and fall together, using a rank correlation test (Kendall’s tau).</p>
+<p>The headline is that <strong>the two types grow in different ways.</strong></p>
+<ul>
+<li><strong>Type 1 particles change shape.</strong> As they gain mass, their volume, surface area and size change quickly, and their properties are tightly linked to one another. Their ring counts barely move, and five-, six- and seven-membered rings form independently of each other.</li>
+<li><strong>Type 2 particles change chemistry.</strong> Their shape settles down (much less spread in volume, size and density), but their rings reorganize. The number of six-membered rings shoots up with mass, while the <em>fractions</em> of five- and seven-membered rings fall. The less stable odd-sized rings are breaking and re-forming as six-membered ones, the most stable ring structure.</li>
+</ul>
+<figure class="fig wide"><img alt="Six scatter plots against molar mass, coloured by temperature: the number and the fraction of five-, six- and seven-membered rings, with a vertical line marking the change from type 1 to type 2" loading="lazy" decoding="async" width="1840" height="1465" src="/_astro/fig-5-10.DNO9JX2K_1YqFQn.webp"><figcaption>How rings evolve as particles grow, at four temperatures (K). Top: number of five-, six- and seven-membered rings. Bottom: their fractions. Right of the red line (type 2), six-membered rings take over. Dissertation, Figure 5.10.</figcaption></figure>
+<p>Temperature splits along the same line. Over the range studied, it had little effect on a particle’s <strong>shape</strong> (volume, surface area, size), but it did change its <strong>chemistry</strong>: hotter simulations produced more six-membered rings in type 2 particles.</p>
+<p>The averages tell the same story:</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type 1</th>
+<th>Type 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carbon atoms (range)</td>
+<td>65–818</td>
+<td>759–1,503</td>
+</tr>
+<tr>
+<td>Molar mass (g/mol)</td>
+<td>4,074</td>
+<td>16,105</td>
+</tr>
+<tr>
+<td>Radius of gyration (Å)</td>
+<td>11.3</td>
+<td>15.5</td>
+</tr>
+<tr>
+<td>Atomic fractal dimension</td>
+<td>2.09</td>
+<td>2.46</td>
+</tr>
+<tr>
+<td>Density (g/cm³)</td>
+<td>1.50</td>
+<td>1.53</td>
+</tr>
+<tr>
+<td>Share of rings that are 5-membered</td>
+<td>0.37</td>
+<td>0.22</td>
+</tr>
+<tr>
+<td>Share of rings that are 6-membered</td>
+<td>0.40</td>
+<td>0.61</td>
+</tr>
+<tr>
+<td>Share of rings that are 7-membered</td>
+<td>0.23</td>
+<td>0.18</td>
+</tr>
+</tbody>
+</table>
+<p>The simulations hold up against experiment here too. The mean C/H ratio of the simulated particles, 2.36 (standard deviation 0.37), matches the 2.33 ± 0.16 measured for young soot in a premixed ethylene flame, and their density of 1.50 to 1.53 g/cm³ matches the roughly 1.5 g/cm³ found in experiments.</p>
+<p>Finally, the chapter maps how every property relates to every other, separately for each type. If the two types behaved alike, the map would be symmetric. It is not.</p>
+<figure class="fig side"><img alt="A correlation matrix of twelve particle properties, coloured from green (positively correlated) to pink (negatively correlated), with type 1 in the lower-left triangle and type 2 in the upper-right" loading="lazy" decoding="async" width="640" height="576" src="/_astro/fig-5-11.DtfBySqQ_29xTgQ.webp"><figcaption>How particle properties move together. Lower left: type 1. Upper right: type 2. Green means two properties rise together, pink means one rises as the other falls. Dissertation, Figure 5.11.</figcaption></figure>
+<p>For example, mass and empirical density are almost unrelated in type 1 particles but negatively correlated in type 2. Numbers like these, with their spread, are exactly what engineering models need in place of a single assumed sphere, and a map like this is a starting point for a simpler, reduced-order soot model.</p>
+<h2 id="chapter-6-sponges-not-marbles">Chapter 6: sponges, not marbles</h2>
+<p>The last chapter turns from the carbon to the empty space. A particle’s surface is where it meets the world: where oxygen attacks it, where pollutants and water stick to it. So how much surface do these particles have, and how much of it is hidden inside?</p>
+<p>This chapter focuses on the 2,654 type 2 particles, whose internal structure is well developed. The analysis pipeline:</p>
+<ol>
+<li>Map each particle’s outer surface and internal cavities with MoloVol, using a small probe with the van der Waals radius of nitrogen (1.66 Å) together with a larger 5 Å probe that traces the particle’s outer envelope.</li>
+<li>Turn those maps into 3D surface meshes with PyMOL.</li>
+<li>Measure how rough and space-filling the surfaces and cavities are, using StereoFractAnalyzer, a box-counting tool I wrote and <a href="https://pypi.org/project/StereoFractAnalyzer/">published on PyPI</a>.</li>
+<li>Classify and measure every cavity.</li>
+</ol>
+<figure class="fig"><img alt="A soot particle as a molecular structure, as a rendered surface, and with its internal cavities shown in pink, next to a 1 nanometer scale bar" loading="lazy" decoding="async" width="1360" height="916" src="/_astro/fig-6-3.BRslI_S8_2hOLid.webp"><figcaption>One simulated particle: the molecular structure, its rendered surface, and the cavities inside it (pink). The scale bar is 1 nanometer. Dissertation, Figure 6.3.</figcaption></figure>
+<p>Cavities come in three kinds, depending on how they connect to the outside: <strong>tunnels</strong>, with two or more openings to the surface; <strong>pockets</strong>, with one; and <strong>isolated</strong> voids, sealed inside.</p>
+<figure class="fig side"><img alt="Sketch of an irregular particle containing tunnels that cross it, pockets that open to the surface, and isolated closed cavities" loading="lazy" decoding="async" width="640" height="364" src="/_astro/fig-6-1.Do1qJtSd_cyUf3.webp"><figcaption>Three kinds of cavity: tunnels, pockets and isolated voids. Dissertation, Figure 6.1.</figcaption></figure>
+<p>What we found:</p>
+<ul>
+<li><strong>They are porous.</strong> About 22 % of a particle’s volume is empty space (a specific pore volume of about 0.19 cm³ per gram), and every pore is a <em>micropore</em>, narrower than 2 nanometers.</li>
+<li><strong>They have an enormous surface.</strong> All those micropores add up to a specific surface area of about 2,650 m² per gram. A single gram of these particles would have roughly the floor area of six basketball courts.</li>
+<li><strong>They are rough and irregular.</strong> The surface fractal dimension is about 2.2 (a perfectly smooth surface would be 2), sphericity is about 0.57 and average circularity about 0.66.</li>
+<li><strong>Pockets dominate.</strong> Average cavity sizes are about 0.9 nm for tunnels, 0.5 nm for pockets and 0.3 nm for isolated voids. Tunnels are the largest but the rarest. Pockets are small but so numerous that they hold the largest share of the empty volume and supply most of the internal surface area. Isolated voids are the roundest; tunnels and pockets are more elongated.</li>
+<li><strong>Pore sizes follow a log-normal distribution:</strong> many small pores and a few larger ones.</li>
+</ul>
+<figure class="fig"><img alt="Four pore-size distributions against cavity diameter from 1 to 20 angstroms: tunnels, pockets, isolated cavities, and all combined" loading="lazy" decoding="async" width="1360" height="1078" src="/_astro/fig-6-14.2NJdhUiE_YC6JE.webp"><figcaption>Average pore-size distribution for each kind of cavity, and for all of them combined (bottom right). Every cavity is narrower than 2 nanometers (20 Å). Dissertation, Figure 6.14.</figcaption></figure>
+<p>The most practical result is a pair of correlations. Engineering soot models usually track a particle’s volume, but nothing about its pores. We found that a particle’s total pore volume tracks its pore surface area well (R² ≈ 0.70), and tracks the particle’s own volume reasonably well (R² ≈ 0.60). That gives a model a way to estimate a particle’s hidden surface from a quantity it already carries. As with shape in Chapter 5, the process temperature made no significant difference overall.</p>
+<p>The method is not limited to soot. It works on any atomistic carbon structure: carbon black, biochar, and the porous carbons used in catalysis, adsorption and energy storage.</p>
+<h2 id="what-is-new">What is new</h2>
+<ul>
+<li><strong>A tool for the field.</strong> MAFIA-MD reads raw reactive simulations and turns them into ring statistics, chemistry and microscope-comparable fringe measurements, without the huge bond files. It is open source.</li>
+<li><strong>Data-driven types.</strong> The two kinds of newborn particle were not assumed; they emerged from the data. The carbon count turned out to be a simple, reliable marker for telling them apart.</li>
+<li><strong>A core–shell structure from the start.</strong> Incipient particles develop a dense, ring-rich core and a layered shell, with a measurable boundary at 0.5 to 0.6 of the radius of gyration, and only after they pass from type 1 to type 2.</li>
+<li><strong>Shape first, then chemistry.</strong> Young particles change mainly in shape; older ones mainly in chemistry, as odd-sized rings give way to six-membered ones.</li>
+<li><strong>The first detailed map of their pores.</strong> To our knowledge, the first detailed look at the surfaces and cavities of incipient soot: three kinds of micropore, an enormous internal surface, and correlations that connect hidden surface area to quantities models already track.</li>
+<li><strong>Numbers models can use.</strong> In place of a sphere of fixed density, the dissertation provides measured distributions and relationships among size, shape, density, ring chemistry, porosity and surface area, checked against experimental density and C/H ratio.</li>
+</ul>
+<h2 id="limits-and-what-comes-next">Limits, and what comes next</h2>
+<p>Every simulation is a simplification, and these are worth stating plainly. This work studied one fuel, acetylene, without oxygen, at fixed temperatures, and only the earliest stages of a particle’s life. Each of those suggests a next step:</p>
+<ul>
+<li><strong>Other fuels</strong>, such as ethylene, n-heptane and n-dodecane, and oxygenated fuels such as biodiesel, which are known to change how much soot forms and what it is like.</li>
+<li><strong>Changing temperatures and high pressures</strong>, like those inside engines, gas turbines and rocket engines.</li>
+<li><strong>Later stages</strong>, when particles collide and stick together into aggregates, by coupling molecular simulations with larger-scale particle methods.</li>
+<li><strong>Reaction pathways</strong>, picked out of the enormous simulation data with network analysis or machine learning, especially the roles of PAHs and resonance-stabilized radicals.</li>
+<li><strong>Up the scales</strong>, carrying these molecular results into the sectional and method-of-moments models used in combustion simulations, and checking them against experiments such as laser-induced incandescence and mass spectrometry.</li>
+</ul>
+<p>The goal is the same at every scale: better predictions of how much soot forms and what it is like, and from those, cleaner engines and air.</p>
+<h2 id="read-more">Read more</h2>
+<ul>
+<li><strong><a href="/dissertation">Explore the dissertation</a>:</strong> an interactive map of every chapter, with its figures.</li>
+<li><strong><a href="/files/dissertation.pdf">The full dissertation (PDF)</a></strong></li>
+<li><strong>The papers behind the chapters:</strong>
+<ul>
+<li>Chapter 2, MAFIA-MD: <a href="https://doi.org/10.1016/j.cpc.2022.108325">Computer Physics Communications, 2022</a></li>
+<li>Chapter 3: <em>A Closer Look into the Formation of Soot Particles: A Molecular Dynamics Study</em>, 12th U.S. National Combustion Meeting, 2021</li>
+<li>Chapter 4, internal structure: <a href="https://doi.org/10.1021/acs.jpca.4c01548">Journal of Physical Chemistry A, 2024</a></li>
+<li>Chapter 5, physicochemical evolution: <a href="https://doi.org/10.1016/j.fuel.2024.132197">Fuel, 2024</a></li>
+<li>Chapter 6, pores and surfaces: <a href="https://doi.org/10.1016/j.fuel.2025.136692">Fuel, 2026</a></li>
+</ul>
+</li>
+<li><strong>The tools:</strong> <a href="https://github.com/kmmukut/MAFIA-MD">MAFIA-MD</a> and <a href="https://pypi.org/project/StereoFractAnalyzer/">StereoFractAnalyzer</a></li>
+</ul>
+<p>This work was supported by the National Science Foundation (grant No. 2144290). My thanks go to my advisor, Dr. Somesh Roy; to my collaborators, Dr. Eirini Goudeli and Dr. Georgios A. Kelesidis; and to Anindya Ganguly and Akaash Sharma for their help with the simulations.</p>
+</div><footer class="foot" data-astro-cid-zg7dkzxc><nav class="adj" aria-label="More posts" data-astro-cid-zg7dkzxc><span data-astro-cid-zg7dkzxc></span><span data-astro-cid-zg7dkzxc></span></nav><p data-astro-cid-zg7dkzxc><a class="all" href="/blog" data-astro-cid-zg7dkzxc>All posts →</a></p></footer></article></main><footer class="site"><div class="in"><div class="mono">Contact</div><a class="mail" href="mailto:kmukut@umn.edu">kmukut@umn.edu</a><div class="links"><a href="https://scholar.google.com/citations?user=Jloes5MAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Khaled_Mukut">ResearchGate</a><a href="https://orcid.org/0000-0001-8378-5699">ORCID</a><a href="https://github.com/kmmukut">GitHub</a><a href="https://www.linkedin.com/in/kmmukut/">LinkedIn</a><span class="aff">Dept. of Mechanical Engineering · University of Minnesota Twin Cities</span></div></div></footer></body></html>
