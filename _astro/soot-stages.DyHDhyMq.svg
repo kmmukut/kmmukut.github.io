@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 526" width="520" height="526" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">The stages of soot formation</title>
+<desc id="d">Five stages from top to bottom: fuel breaks down into precursors, inception of the first particles (highlighted as the focus of the dissertation), surface growth, coagulation and aggregation, and oxidation.</desc>
+<rect width="520" height="526" fill="#ffffff"/>
+<line x1="19.3" y1="45.9" x2="32.7" y2="50.1" stroke="#111315" stroke-width="2" stroke-linecap="round"/>
+<line x1="34.2" y1="80.0" x2="45.8" y2="72.0" stroke="#111315" stroke-width="2" stroke-linecap="round"/>
+<line x1="54.8" y1="37.8" x2="61.2" y2="50.2" stroke="#111315" stroke-width="2" stroke-linecap="round"/>
+<line x1="59.1" y1="70.6" x2="72.9" y2="73.4" stroke="#111315" stroke-width="2" stroke-linecap="round"/>
+<polygon points="97.8,62.5 90.0,67.0 82.2,62.5 82.2,53.5 90.0,49.0 97.8,53.5" fill="none" stroke="#111315" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="113.4,62.5 105.6,67.0 97.8,62.5 97.8,53.5 105.6,49.0 113.4,53.5" fill="none" stroke="#111315" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="128.0" y="42.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Fuel breaks down</text>
+<text x="128.0" y="68.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Small molecules build up into</text>
+<text x="128.0" y="91.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">ring-shaped PAHs, the precursors.</text>
+<rect x="8" y="114" width="504" height="96" fill="#f3efe9"/>
+<rect x="8" y="114" width="4" height="96" fill="#7a0019"/>
+<polygon points="66.9,166.0 60.0,170.0 53.1,166.0 53.1,158.0 60.0,154.0 66.9,158.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="80.8,166.0 73.9,170.0 66.9,166.0 66.9,158.0 73.9,154.0 80.8,158.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="53.1,166.0 46.1,170.0 39.2,166.0 39.2,158.0 46.1,154.0 53.1,158.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="73.9,178.0 66.9,182.0 60.0,178.0 60.0,170.0 66.9,166.0 73.9,170.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="73.9,154.0 66.9,158.0 60.0,154.0 60.0,146.0 66.9,142.0 73.9,146.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="60.0,178.0 53.1,182.0 46.1,178.0 46.1,170.0 53.1,166.0 60.0,170.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="60.0,154.0 53.1,158.0 46.1,154.0 46.1,146.0 53.1,142.0 60.0,146.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="87.7,154.0 80.8,158.0 73.9,154.0 73.9,146.0 80.8,142.0 87.7,146.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="46.1,178.0 39.2,182.0 32.3,178.0 32.3,170.0 39.2,166.0 46.1,170.0" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="128.0" y="142.0" font-size="20" fill="#7a0019" text-anchor="start" font-weight="600">Inception</text>
+<text x="128.0" y="168.0" font-size="18" fill="#111315" text-anchor="start" font-weight="400">The first solid particles form.</text>
+<text x="128.0" y="191.0" font-size="18" fill="#111315" text-anchor="start" font-weight="400">The least understood step.</text>
+<circle cx="334" cy="136" r="4" fill="#ffcc33"/>
+<text x="344.0" y="141.0" font-size="13" fill="#7a0019" text-anchor="start" font-weight="500" letter-spacing="1.2">THIS DISSERTATION</text>
+<circle cx="60" cy="262.0" r="17" fill="#111315"/>
+<circle cx="94.4" cy="272.6" r="2.4" fill="#555a60"/>
+<line x1="91.5" y1="271.8" x2="82.9" y2="269.1" stroke="#555a60" stroke-width="1.2"/>
+<circle cx="68.0" cy="297.1" r="2.4" fill="#555a60"/>
+<line x1="67.3" y1="294.2" x2="65.3" y2="285.4" stroke="#555a60" stroke-width="1.2"/>
+<circle cx="33.6" cy="286.5" r="2.4" fill="#555a60"/>
+<line x1="35.8" y1="284.4" x2="42.4" y2="278.3" stroke="#555a60" stroke-width="1.2"/>
+<circle cx="25.6" cy="251.4" r="2.4" fill="#555a60"/>
+<line x1="28.5" y1="252.2" x2="37.1" y2="254.9" stroke="#555a60" stroke-width="1.2"/>
+<circle cx="52.0" cy="226.9" r="2.4" fill="#555a60"/>
+<line x1="52.7" y1="229.8" x2="54.7" y2="238.6" stroke="#555a60" stroke-width="1.2"/>
+<circle cx="86.4" cy="237.5" r="2.4" fill="#555a60"/>
+<line x1="84.2" y1="239.6" x2="77.6" y2="245.7" stroke="#555a60" stroke-width="1.2"/>
+<text x="128.0" y="242.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Surface growth</text>
+<text x="128.0" y="268.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Particles pick up more</text>
+<text x="128.0" y="291.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">material from the gas.</text>
+<circle cx="24" cy="370.0" r="9" fill="#111315"/>
+<circle cx="40" cy="360.0" r="9" fill="#111315"/>
+<circle cx="56" cy="368.0" r="9" fill="#111315"/>
+<circle cx="71" cy="356.0" r="9" fill="#111315"/>
+<circle cx="85" cy="364.0" r="9" fill="#111315"/>
+<circle cx="98" cy="352.0" r="9" fill="#111315"/>
+<text x="128.0" y="342.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Coagulation and aggregation</text>
+<text x="128.0" y="368.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Particles collide and stick</text>
+<text x="128.0" y="391.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">into chains and clusters.</text>
+<circle cx="50" cy="462.0" r="17" fill="#111315"/>
+<circle cx="64" cy="456.0" r="12" fill="#ffffff"/>
+<circle cx="82" cy="448.0" r="2.6" fill="#555a60"/>
+<circle cx="90" cy="462.0" r="2.6" fill="#555a60"/>
+<circle cx="84" cy="476.0" r="2.6" fill="#555a60"/>
+<text x="128.0" y="442.0" font-size="20" fill="#111315" text-anchor="start" font-weight="600">Oxidation</text>
+<text x="128.0" y="468.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">Oxygen burns part of the</text>
+<text x="128.0" y="491.0" font-size="18" fill="#555a60" text-anchor="start" font-weight="400">soot away again.</text>
+<line x1="60" y1="100" x2="60" y2="119" stroke="#555a60" stroke-width="1.4"/><path d="M55,118 L60,126 L65,118" fill="none" stroke="#555a60" stroke-width="1.4"/>
+<line x1="60" y1="200" x2="60" y2="219" stroke="#555a60" stroke-width="1.4"/><path d="M55,218 L60,226 L65,218" fill="none" stroke="#555a60" stroke-width="1.4"/>
+<line x1="60" y1="300" x2="60" y2="319" stroke="#555a60" stroke-width="1.4"/><path d="M55,318 L60,326 L65,318" fill="none" stroke="#555a60" stroke-width="1.4"/>
+<line x1="60" y1="400" x2="60" y2="419" stroke="#555a60" stroke-width="1.4"/><path d="M55,418 L60,426 L65,418" fill="none" stroke="#555a60" stroke-width="1.4"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">How small and how fast soot inception is</title>
+<desc id="d">Two logarithmic scales. Length, 0.1 to 100 nanometers: average cavity sizes 0.3 to 0.9 nm, a type 2 particle radius of gyration of about 1.5 nm, the 7.5 nm simulation box, and soot in exhaust under 100 nm. Time, 0.1 femtoseconds to 1 microsecond: one simulation time step of 0.25 fs, chains forming at 0.05 ns, the first rings at 0.3 ns, the end of a run at 10 ns, and inception in a flame taking under a microsecond.</desc>
+<rect width="520" height="520" fill="#ffffff"/>
+<text x="34.0" y="40.0" font-size="14" fill="#7a0019" text-anchor="start" font-weight="500" letter-spacing="1.2">HOW SMALL</text>
+<text x="34.0" y="62.0" font-size="16" fill="#555a60" text-anchor="start" font-weight="400" font-style="italic">log scale: each tick is ten times the last</text>
+<line x1="34" y1="162" x2="486" y2="162" stroke="#111315" stroke-width="1.4"/>
+<line x1="34.0" y1="157" x2="34.0" y2="167" stroke="#111315" stroke-width="1.2"/>
+<text x="34.0" y="185.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">0.1 nm</text>
+<line x1="184.7" y1="157" x2="184.7" y2="167" stroke="#111315" stroke-width="1.2"/>
+<text x="184.7" y="185.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">1 nm</text>
+<line x1="335.3" y1="157" x2="335.3" y2="167" stroke="#111315" stroke-width="1.2"/>
+<text x="335.3" y="185.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">10 nm</text>
+<line x1="486.0" y1="157" x2="486.0" y2="167" stroke="#111315" stroke-width="1.2"/>
+<text x="486.0" y="185.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">100 nm</text>
+<rect x="105.9" y="158" width="71.9" height="8" fill="#7a0019" opacity=".35"/>
+<line x1="105.9" y1="162" x2="105.9" y2="196" stroke="#7a0019" stroke-width="1"/>
+<circle cx="105.9" cy="162" r="4.5" fill="#7a0019"/>
+<text x="110.9" y="212.0" font-size="16" text-anchor="start" fill="#111315"><tspan font-weight="600">0.3–0.9 nm</tspan> <tspan fill="#555a60">average cavity sizes</tspan></text>
+<line x1="211.2" y1="162" x2="211.2" y2="148" stroke="#7a0019" stroke-width="1"/>
+<circle cx="211.2" cy="162" r="4.5" fill="#7a0019"/>
+<text x="216.2" y="144.0" font-size="16" text-anchor="start" fill="#111315"><tspan font-weight="600">1.5 nm</tspan> <tspan fill="#555a60">radius of gyration (type 2)</tspan></text>
+<line x1="316.5" y1="162" x2="316.5" y2="232" stroke="#7a0019" stroke-width="1"/>
+<circle cx="316.5" cy="162" r="4.5" fill="#7a0019"/>
+<text x="311.5" y="248.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">7.5 nm</tspan> <tspan fill="#555a60">simulation box</tspan></text>
+<line x1="486.0" y1="162" x2="486.0" y2="112" stroke="#7a0019" stroke-width="1"/>
+<circle cx="486.0" cy="162" r="4.5" fill="#7a0019"/>
+<text x="481.0" y="108.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">under 100 nm</tspan> <tspan fill="#555a60">soot in exhaust</tspan></text>
+<text x="34.0" y="298.0" font-size="14" fill="#7a0019" text-anchor="start" font-weight="500" letter-spacing="1.2">HOW FAST</text>
+<text x="34.0" y="320.0" font-size="16" fill="#555a60" text-anchor="start" font-weight="400" font-style="italic">log scale: each tick is a thousand times the last</text>
+<line x1="34" y1="420" x2="486" y2="420" stroke="#111315" stroke-width="1.4"/>
+<line x1="79.2" y1="415" x2="79.2" y2="425" stroke="#111315" stroke-width="1.2"/>
+<text x="79.2" y="443.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">1 fs</text>
+<line x1="214.8" y1="415" x2="214.8" y2="425" stroke="#111315" stroke-width="1.2"/>
+<text x="214.8" y="443.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">1 ps</text>
+<line x1="350.4" y1="415" x2="350.4" y2="425" stroke="#111315" stroke-width="1.2"/>
+<text x="350.4" y="443.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">1 ns</text>
+<line x1="486.0" y1="415" x2="486.0" y2="425" stroke="#111315" stroke-width="1.2"/>
+<text x="486.0" y="443.0" font-size="15" fill="#555a60" text-anchor="middle" font-weight="400">1 µs</text>
+<line x1="52.0" y1="420" x2="52.0" y2="490" stroke="#7a0019" stroke-width="1"/>
+<circle cx="52.0" cy="420" r="4.5" fill="#7a0019"/>
+<text x="57.0" y="506.0" font-size="16" text-anchor="start" fill="#111315"><tspan font-weight="600">0.25 fs</tspan> <tspan fill="#555a60">one time step</tspan></text>
+<line x1="291.6" y1="420" x2="291.6" y2="454" stroke="#7a0019" stroke-width="1"/>
+<circle cx="291.6" cy="420" r="4.5" fill="#7a0019"/>
+<text x="286.6" y="470.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">0.05 ns</tspan> <tspan fill="#555a60">chains form</tspan></text>
+<line x1="326.8" y1="420" x2="326.8" y2="406" stroke="#7a0019" stroke-width="1"/>
+<circle cx="326.8" cy="420" r="4.5" fill="#7a0019"/>
+<text x="321.8" y="402.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">0.3 ns</tspan> <tspan fill="#555a60">first rings</tspan></text>
+<line x1="395.6" y1="420" x2="395.6" y2="490" stroke="#7a0019" stroke-width="1"/>
+<circle cx="395.6" cy="420" r="4.5" fill="#7a0019"/>
+<text x="390.6" y="506.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">10 ns</tspan> <tspan fill="#555a60">run ends</tspan></text>
+<line x1="486.0" y1="420" x2="486.0" y2="370" stroke="#7a0019" stroke-width="1"/>
+<circle cx="486.0" cy="420" r="4.5" fill="#7a0019"/>
+<text x="481.0" y="366.0" font-size="16" text-anchor="end" fill="#111315"><tspan font-weight="600">under 1 µs</tspan> <tspan fill="#555a60">inception in a flame</tspan></text>
+</svg>
