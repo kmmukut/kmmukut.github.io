@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 318" width="520" height="318" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">One router, three separate networks (a concept, not the real configuration)</title>
+<desc id="d">The internet connects to a router running OpenWRT. The router splits the home into three virtual networks (VLANs): the main network for my own devices, a guest network with internet only, and an IoT network for smart-home gadgets, kept apart. Traffic between the networks is blocked unless a rule allows it.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#111315"/>
+</marker>
+</defs>
+<rect width="520" height="318" fill="#ffffff"/>
+<rect x="195" y="16" width="130" height="40" rx="6" fill="#ffffff" stroke="#555a60" stroke-width="1.5"/>
+<text x="260" y="42" font-size="18" fill="#111315" font-weight="600" text-anchor="middle">Internet</text>
+<line x1="260" y1="56" x2="260" y2="84" stroke="#111315" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<rect x="150" y="88" width="220" height="58" rx="6" fill="#ffffff" stroke="#7a0019" stroke-width="2"/>
+<text x="260" y="113" font-size="20" fill="#111315" font-weight="600" text-anchor="middle">OpenWRT router</text>
+<text x="260" y="136" font-size="16" fill="#555a60" text-anchor="middle">my firewall, my rules</text>
+<g stroke="#111315" stroke-width="1.5" fill="none">
+<line x1="260" y1="146" x2="260" y2="170"/>
+<line x1="100" y1="170" x2="420" y2="170"/>
+<line x1="100" y1="170" x2="100" y2="196"/>
+<line x1="260" y1="170" x2="260" y2="196"/>
+<line x1="420" y1="170" x2="420" y2="196"/>
+</g>
+<g fill="#ffffff" stroke="#111315" stroke-width="1.5">
+<rect x="24" y="196" width="152" height="70" rx="6"/>
+<rect x="184" y="196" width="152" height="70" rx="6"/>
+<rect x="344" y="196" width="152" height="70" rx="6"/>
+</g>
+<g font-size="18" fill="#111315" font-weight="600" text-anchor="middle">
+<text x="100" y="225">Main</text>
+<text x="260" y="225">Guest</text>
+<text x="420" y="225">IoT</text>
+</g>
+<g font-size="16" fill="#555a60" text-anchor="middle">
+<text x="100" y="250">my own devices</text>
+<text x="260" y="250">internet only</text>
+<text x="420" y="250">gadgets, kept apart</text>
+</g>
+<g stroke="#7a0019" stroke-width="2" stroke-dasharray="5 4">
+<line x1="180" y1="200" x2="180" y2="262"/>
+<line x1="340" y1="200" x2="340" y2="262"/>
+</g>
+<text x="260" y="300" font-size="16" fill="#555a60" text-anchor="middle">Traffic between the networks is blocked unless a rule allows it</text>
+</svg>

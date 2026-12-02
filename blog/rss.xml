@@ -6,17 +6,7 @@
     <atom:link href="https://kmmukut.pages.dev/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Notes on research, scientific tools, and the occasional personal post.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 01 Jul 2026 00:00:00 GMT</lastBuildDate>
-    <item>
-      <title>Networking as a hobby: my homelab</title>
-      <link>https://kmmukut.pages.dev/blog/homelab</link>
-      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/homelab</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>My hobby is networking: making machines in different places behave like one private network. Here is my homelab, two small desktops and a little cloud server, what runs on it, and how it all connects, without giving away the map.</description>
-      <category domain="https://kmmukut.pages.dev/blog/tag/homelab">Homelab</category>
-      <category domain="https://kmmukut.pages.dev/blog/tag/networking">Networking</category>
-      <category domain="https://kmmukut.pages.dev/blog/tag/self-hosting">Self-hosting</category>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>How soot is born: my dissertation, from the molecule up</title>
       <link>https://kmmukut.pages.dev/blog/how-soot-is-born</link>
@@ -26,6 +16,16 @@
       <category domain="https://kmmukut.pages.dev/blog/tag/research">Research</category>
       <category domain="https://kmmukut.pages.dev/blog/tag/soot">Soot</category>
       <category domain="https://kmmukut.pages.dev/blog/tag/molecular-dynamics">Molecular dynamics</category>
+    </item>
+    <item>
+      <title>Networking as a hobby: my homelab</title>
+      <link>https://kmmukut.pages.dev/blog/homelab</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/homelab</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <description>My hobby is networking: making machines in different places behave like one private network. Here is my homelab, two small desktops and a little cloud server, what runs on it, and how it all connects, without giving away the map.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/homelab">Homelab</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/networking">Networking</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/self-hosting">Self-hosting</category>
     </item>
   </channel>
 </rss>
