@@ -1,0 +1,16 @@
+# Cloudflare Pages redirects: keep legacy Mobirise URLs working (301 = permanent).
+# Pages already serves /page.html at /page; these cover renamed and merged pages.
+/CV.html                          /cv                  301
+/Education.html                   /cv#sec-education    301
+/Experience.html                  /cv#sec-positions    301
+/Publications.html                /publications        301
+/interest.html                    /research            301
+/Resources.html                   /software            301
+/Multiphase-CFD-Solver.html       /software#solver     301
+/Highlights.html                  /news                301
+/Announcement.html                /news/archive        301
+/Photos.html                      /photography         301
+/Disseration-interactive.html     /dissertation        301
+/contacts.html                    /contact             301
+# Hosted PDFs moved from /assets/files/ to /files/
+/assets/files/*                   /files/:splat        301
