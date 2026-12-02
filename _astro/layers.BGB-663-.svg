@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 486" width="520" height="486" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">From hardware to services</title>
+<desc id="d">Six layers from top to bottom: services, about 75 containers for writing, AI, photos and automation; stacks, one compose file each, 26 stacks managed in Portainer; the engine, Docker, where the same images run anywhere; isolation, Linux containers as separate systems on shared hardware; the hypervisor, Proxmox, with virtual machines and containers; and the hardware, two HP mini desktops with 32 GB and 16 GB of memory.</desc>
+<rect width="520" height="486" fill="#ffffff"/>
+<g fill="#ffffff" stroke="#d9d9d4" stroke-width="1.5">
+<rect x="24" y="20" width="472" height="66" rx="4"/>
+<rect x="24" y="96" width="472" height="66" rx="4"/>
+<rect x="24" y="172" width="472" height="66" rx="4"/>
+<rect x="24" y="248" width="472" height="66" rx="4"/>
+<rect x="24" y="324" width="472" height="66" rx="4"/>
+<rect x="24" y="400" width="472" height="66" rx="4"/>
+</g>
+<g stroke="#d9d9d4" stroke-width="1">
+<line x1="152" y1="34" x2="152" y2="72"/>
+<line x1="152" y1="110" x2="152" y2="148"/>
+<line x1="152" y1="186" x2="152" y2="224"/>
+<line x1="152" y1="262" x2="152" y2="300"/>
+<line x1="152" y1="338" x2="152" y2="376"/>
+<line x1="152" y1="414" x2="152" y2="452"/>
+</g>
+<g font-size="13" fill="#555a60" font-weight="500" letter-spacing="1.2">
+<text x="44" y="58">SERVICES</text>
+<text x="44" y="134">STACKS</text>
+<text x="44" y="210">ENGINE</text>
+<text x="44" y="286">ISOLATION</text>
+<text x="44" y="362">HYPERVISOR</text>
+<text x="44" y="438">HARDWARE</text>
+</g>
+<g font-size="20" fill="#111315" font-weight="600">
+<text x="170" y="49">About 75 containers</text>
+<text x="170" y="125">One compose file each</text>
+<text x="170" y="201">Docker</text>
+<text x="170" y="277">Linux containers</text>
+<text x="170" y="353">Proxmox</text>
+<text x="170" y="429">Two HP mini desktops</text>
+</g>
+<g font-size="18" fill="#555a60" font-weight="400">
+<text x="170" y="73">Writing, AI, photos, automation</text>
+<text x="170" y="149">26 stacks, managed in Portainer</text>
+<text x="170" y="225">The same images run anywhere</text>
+<text x="170" y="301">Separate systems, shared hardware</text>
+<text x="170" y="377">Virtual machines and containers</text>
+<text x="170" y="453">32 GB and 16 GB of memory</text>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 424" width="520" height="424" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">One private network across places (a concept, not the real layout)</title>
+<desc id="d">Inside a dashed boundary labelled private network (Tailscale), four kinds of members are all connected to each other: a laptop, a phone, home servers in several places, and an always-on cloud instance. The connections are direct where possible. Outside the boundary, requests from the internet go to Cloudflare, which serves the website (Cloudflare Pages with a GitHub mirror) and passes requests for chosen services through a tunnel that the home servers open from the inside.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#111315"/>
+</marker>
+</defs>
+<rect width="520" height="424" fill="#ffffff"/>
+<rect x="16" y="16" width="488" height="292" rx="10" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="36" y="46" font-size="13" fill="#7a0019" font-weight="500" letter-spacing="1.2">PRIVATE NETWORK (TAILSCALE)</text>
+<g stroke="#7a0019" stroke-width="1.6" fill="none" opacity="0.85">
+<line x1="125" y1="118" x2="395" y2="118"/>
+<line x1="125" y1="252" x2="395" y2="252"/>
+<line x1="125" y1="118" x2="125" y2="252"/>
+<line x1="395" y1="118" x2="395" y2="252"/>
+<line x1="125" y1="118" x2="395" y2="252"/>
+<line x1="395" y1="118" x2="125" y2="252"/>
+</g>
+<rect x="176" y="172" width="168" height="26" fill="#ffffff"/>
+<text x="260" y="191" font-size="16" fill="#555a60" text-anchor="middle">direct where possible</text>
+<line x1="190" y1="274" x2="236" y2="336" stroke="#111315" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<text x="252" y="326" font-size="16" fill="#555a60">tunnel, opened from home</text>
+<g fill="#ffffff" stroke="#111315" stroke-width="1.5">
+<rect x="50" y="96" width="150" height="44" rx="6"/>
+<rect x="320" y="96" width="150" height="44" rx="6"/>
+<rect x="50" y="230" width="150" height="44" rx="6"/>
+<rect x="320" y="230" width="150" height="44" rx="6"/>
+<rect x="195" y="340" width="130" height="44" rx="6"/>
+<rect x="366" y="340" width="130" height="44" rx="6"/>
+</g>
+<rect x="24" y="340" width="130" height="44" rx="6" fill="#ffffff" stroke="#555a60" stroke-width="1.5"/>
+<g stroke="#111315" stroke-width="1.5" marker-end="url(#arrow)">
+<line x1="154" y1="362" x2="191" y2="362"/>
+<line x1="325" y1="362" x2="362" y2="362"/>
+</g>
+<g font-size="18" fill="#111315" font-weight="600" text-anchor="middle">
+<text x="125" y="124">Laptop</text>
+<text x="395" y="124">Phone</text>
+<text x="125" y="258">Home servers</text>
+<text x="395" y="258">Cloud instance</text>
+<text x="89" y="368">Internet</text>
+<text x="260" y="368">Cloudflare</text>
+<text x="431" y="368">Website</text>
+</g>
+<g font-size="16" fill="#555a60" text-anchor="middle">
+<text x="125" y="294">several places</text>
+<text x="395" y="294">always on</text>
+<text x="431" y="406">Pages, GitHub mirror</text>
+</g>
+</svg>
