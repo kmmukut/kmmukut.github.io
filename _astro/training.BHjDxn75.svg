@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="520" height="330" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">How SAGE was trained</title>
+<desc id="d">Four steps from top to bottom: start from Mask R-CNN with weights pre-trained on everyday photographs (COCO); train on 200 synthetic TEM-like images with 8,991 primary particles of known outline, giving SAGE 0; fine-tune on 17 real TEM images segmented by hand (set M1), giving SAGE 1; fine-tune on the same images segmented by other analysts (set M2), giving SAGE 2, the best model.</desc>
+<rect width="520" height="330" fill="#ffffff"/>
+<line x1="122" y1="36" x2="122" y2="276" stroke="#d9d9d4" stroke-width="2"/>
+<g font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">
+<text x="102" y="42">START</text>
+<text x="102" y="122">SYNTHETIC</text>
+<text x="102" y="202">REAL, M1</text>
+<text x="102" y="282">REAL, M2</text>
+</g>
+<circle cx="122" cy="36" r="7" fill="#ffffff" stroke="#111315" stroke-width="1.6"/>
+<g fill="#7a0019">
+<circle cx="122" cy="116" r="7"/>
+<circle cx="122" cy="196" r="7"/>
+<circle cx="122" cy="276" r="7"/>
+</g>
+<g font-size="20" fill="#111315" font-weight="600">
+<text x="144" y="43">Mask R-CNN, COCO weights</text>
+<text x="144" y="123">200 synthetic TEM images</text>
+<text x="144" y="203">17 hand-segmented images</text>
+<text x="144" y="283">Same images, other analysts</text>
+</g>
+<g font-size="18" fill="#555a60" font-weight="400">
+<text x="144" y="67">Pre-trained on everyday photographs</text>
+<text x="144" y="147">8,991 particles of known outline → SAGE<tspan dy="5" font-size="13">0</tspan></text>
+<text x="144" y="227">Real soot, outlined by hand → SAGE<tspan dy="5" font-size="13">1</tspan></text>
+<text x="144" y="307">A second opinion → SAGE<tspan dy="5" font-size="13">2</tspan><tspan dy="-5">, the best model</tspan></text>
+</g>
+</svg>
