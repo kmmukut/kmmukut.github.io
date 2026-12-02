@@ -27,5 +27,65 @@
       <category domain="https://kmmukut.pages.dev/blog/tag/networking">Networking</category>
       <category domain="https://kmmukut.pages.dev/blog/tag/self-hosting">Self-hosting</category>
     </item>
+    <item>
+      <title>LowMachReact-Hex: a multiphysics solver for reacting flows</title>
+      <link>https://kmmukut.pages.dev/blog/lowmachreact-hex</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/lowmachreact-hex</guid>
+      <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
+      <description>What my reacting-flow CFD solver can do: low-Mach, incompressible and compressible flow modes, detailed chemistry, Soret diffusion, thermal radiation, LES and RANS turbulence, on hexahedral and body-fitted meshes, with safeguards that keep stiff flames from crashing a run. With results from its test cases.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/research-software">Research software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/cfd">CFD</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/combustion">Combustion</category>
+    </item>
+    <item>
+      <title>SAGE: teaching a neural network to find soot particles in TEM images</title>
+      <link>https://kmmukut.pages.dev/blog/sage</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/sage</guid>
+      <pubDate>Tue, 23 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Measuring soot from electron-microscope images still means outlining hundreds of overlapping particles by hand. SAGE does it automatically, irregular shapes included, after training first on synthetic images and then on a few hand-segmented real ones.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/research-software">Research software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/machine-learning">Machine learning</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/soot">Soot</category>
+    </item>
+    <item>
+      <title>PyPack: building the starting box for a molecular simulation</title>
+      <link>https://kmmukut.pages.dev/blog/pypack</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/pypack</guid>
+      <pubDate>Sun, 10 Aug 2025 00:00:00 GMT</pubDate>
+      <description>Every reactive simulation starts with a box full of molecules at the right density, none of them overlapping. PyPack builds that box from SMILES strings or structure files and writes it out for LAMMPS, from a small GUI or the command line.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/research-software">Research software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/molecular-dynamics">Molecular dynamics</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/python">Python</category>
+    </item>
+    <item>
+      <title>ChronoCode: a two-factor code generator that keeps nothing</title>
+      <link>https://kmmukut.pages.dev/blog/chronocode</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/chronocode</guid>
+      <pubDate>Sat, 14 Dec 2024 00:00:00 GMT</pubDate>
+      <description>A small, open-source TOTP generator for two-factor authentication. Paste a secret key and get the six-digit code; it runs entirely in your browser, works offline, and never stores or sends your key. Available as a web app and as a Firefox and Chrome extension.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/software">Software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/security">Security</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/web">Web</category>
+    </item>
+    <item>
+      <title>StereoFractAnalyzer: measuring how rough a surface really is</title>
+      <link>https://kmmukut.pages.dev/blog/stereofractanalyzer</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/stereofractanalyzer</guid>
+      <pubDate>Sat, 02 Mar 2024 00:00:00 GMT</pubDate>
+      <description>A small Python package that turns 'jagged' into a number: the fractal dimension of a 3D surface from an STL file, or of a shape in a 2D image, by box counting. Here it is tested on shapes with known answers and run on a rough 3D mesh, slice by slice.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/research-software">Research software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/fractals">Fractals</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/python">Python</category>
+    </item>
+    <item>
+      <title>MAFIA-MD: finding rings and fringes in reactive molecular dynamics</title>
+      <link>https://kmmukut.pages.dev/blog/mafia-md</link>
+      <guid isPermaLink="true">https://kmmukut.pages.dev/blog/mafia-md</guid>
+      <pubDate>Fri, 01 Jul 2022 00:00:00 GMT</pubDate>
+      <description>Reactive simulations of hydrocarbons produce thousands of atoms that bond, break and rearrange. MAFIA-MD reads the small trajectory files and reports which rings formed, which molecules exist, and how their layers stack, without the huge bond files.</description>
+      <category domain="https://kmmukut.pages.dev/blog/tag/research-software">Research software</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/molecular-dynamics">Molecular dynamics</category>
+      <category domain="https://kmmukut.pages.dev/blog/tag/soot">Soot</category>
+    </item>
   </channel>
 </rss>

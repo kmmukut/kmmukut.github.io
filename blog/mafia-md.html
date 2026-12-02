@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MAFIA-MD: finding rings and fringes in reactive molecular dynamics | Khaled Mosharraf Mukut</title><meta name="description" content="Reactive simulations of hydrocarbons produce thousands of atoms that bond, break and rearrange. MAFIA-MD reads the small trajectory files and reports which rings formed, which molecules exist, and how their layers stack, without the huge bond files."><link rel="canonical" href="https://kmmukut.pages.dev/blog/mafia-md"><meta property="og:type" content="website"><meta property="og:title" content="MAFIA-MD: finding rings and fringes in reactive molecular dynamics | Khaled Mosharraf Mukut"><meta property="og:description" content="Reactive simulations of hydrocarbons produce thousands of atoms that bond, break and rearrange. MAFIA-MD reads the small trajectory files and reports which rings formed, which molecules exist, and how their layers stack, without the huge bond files."><meta property="og:url" content="https://kmmukut.pages.dev/blog/mafia-md"><link rel="sitemap" href="/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Blog: Khaled Mosharraf Mukut" href="/blog/rss.xml"><link rel="preload" href="/fonts/newsreader-var-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/_astro/_slug_.BCYFacSy.css"><link rel="stylesheet" href="/_astro/Base.D1h3prMg.css"><script type="module" src="/_astro/page.B3sWyS9n.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><a class="brand" href="/">K. M. Mukut</a><nav class="main" aria-label="Main"><a href="/research">Research</a><a href="/publications">Publications</a><a href="/software">Software</a><a href="/cv">CV</a><a href="/photography">Photography</a><a href="/news">News</a><a href="/blog">Blog</a><a href="/contact">Contact</a></nav></header><main id="main"><article class="wrap post" data-astro-cid-zg7dkzxc><header class="head" data-astro-cid-zg7dkzxc><div class="mono" data-astro-cid-zg7dkzxc><a class="up" href="/blog" data-astro-cid-zg7dkzxc>Blog</a> · <time datetime="2022-07-01" data-astro-cid-zg7dkzxc>July 1, 2022</time> · 7 min read</div><h1 class="page-title" data-astro-cid-zg7dkzxc>MAFIA-MD: finding rings and fringes in reactive molecular dynamics</h1><p class="lede" data-astro-cid-zg7dkzxc>Reactive simulations of hydrocarbons produce thousands of atoms that bond, break and rearrange. MAFIA-MD reads the small trajectory files and reports which rings formed, which molecules exist, and how their layers stack, without the huge bond files.</p><div class="tags mono" data-astro-cid-zg7dkzxc><a href="/blog/tag/research-software" data-astro-cid-zg7dkzxc>Research software</a> · <a href="/blog/tag/molecular-dynamics" data-astro-cid-zg7dkzxc>Molecular dynamics</a> · <a href="/blog/tag/soot" data-astro-cid-zg7dkzxc>Soot</a></div></header><div class="prose" data-astro-cid-zg7dkzxc><p>A reactive molecular dynamics simulation of a hydrocarbon flame is a crowd of atoms that bond, break apart and bond again. The interesting question is what they build. Do the carbon atoms close into rings? Are those rings aromatic, the flat and stable kind that soot is made of? Do the rings stack into layers, like the fringes seen in electron-microscope images of real soot?</p>
+<p>MAFIA-MD, short for <em>Molecular Arrangement and Fringe Identification and Analysis from Molecular Dynamics</em>, answers those questions from the simulation’s trajectory files alone. I developed it during my Ph.D. at Marquette University, and the paper describing it, with Dr. Somesh Roy and Dr. Eirini Goudeli, is published in <a href="https://doi.org/10.1016/j.cpc.2022.108325">Computer Physics Communications</a>.</p>
+<h2 id="the-bond-file-is-the-big-one">The bond file is the big one</h2>
+<p>Reactive simulation codes write two kinds of output. Trajectory files (<code>.xyz</code>) hold the position of every atom at each saved moment. Bond files record which atoms are bonded, and how strongly. For chemistry you want the bonds, but bond files grow fast. In one example from the paper, 0.1 nanoseconds of acetylene combustion with 6,000 atoms at 1500 K produced a bond file of about 5 GB, against a trajectory file of about 300 MB. In a fast-reacting system you also need to save often, so the difference adds up.</p>
+<p>MAFIA-MD works from the small files. It rebuilds the connections it needs from the atom positions, then looks for structure.</p>
+<h2 id="what-it-tells-you">What it tells you</h2>
+<ul>
+<li><strong>Rings:</strong> the number of 5-, 6- and 7-membered carbon rings, the C/H ratio, and the share of carbon atoms in rings (alicyclic or aromatic) against those in chains (aliphatic).</li>
+<li><strong>Molecules:</strong> every molecule in the box as a SMILES string or an SDF file, ready for other chemistry tools. Bond orders come from a modified version of xyz2mol with RDKit, and they are what tells the aromatic rings apart from the rest.</li>
+<li><strong>Fringes:</strong> a histogram and a smooth distribution of the spacing between stacked ring layers, for direct comparison with high-resolution transmission electron microscopy (HRTEM) of soot.</li>
+</ul>
+<p>It processes a whole folder of snapshots in one run, through a small graphical interface.</p>
+<h2 id="how-it-works">How it works</h2>
+<figure class="fig narrow"><img alt="A vertical sequence of five steps: trajectory snapshots with atom positions only; carbon atoms only; overlapping subdomains with an 8 angstrom span and duplicates removed; a bond graph of carbon pairs 1.2 to 1.8 angstrom apart; and 5-, 6- and 7-membered rings found with Johnson’s algorithm. Three outputs follow: ring statistics, molecules as SMILES and SDF, and a fringe spacing histogram" loading="lazy" decoding="async" width="640" height="578" src="/_astro/how-it-works.CyAPMyc1_1q1F5s.svg"><figcaption>From atom positions to rings, molecules and fringes. Diagram drawn for this post.</figcaption></figure>
+<p>The core idea is to treat the carbon atoms as a network. Two carbon atoms count as bonded when their distance falls inside a window, 1.2 to 1.8 Å by default. A window rather than a single bond length, because atoms vibrate in a simulation. That turns a list of coordinates into a graph, and finding rings becomes finding closed loops in the graph. MAFIA-MD builds the graph with NetworkX and uses Johnson’s algorithm, a depth-first search that lists every elementary cycle, keeping the 5-, 6- and 7-membered ones that matter for soot.</p>
+<p>The catch is cost. In a dense cluster the number of possible loops explodes, so the box is cut into smaller pieces that are searched one at a time. Cut carelessly, and every ring that straddles a boundary is lost. MAFIA-MD makes the pieces overlap by at least the width of the largest ring; an 8 Å span catches rings of up to seven members. A ring that shows up in two overlapping pieces is recognized by its atom indices and counted once.</p>
+<figure class="fig"><img alt="Two ways of splitting a box of rings into four regions. Without overlap, rings on the boundaries are missed. With overlapping regions, every ring falls wholly inside at least one region. Below, a six-membered ring of side a needs an overlap of at least 2a" loading="lazy" decoding="async" width="1360" height="1521" src="/_astro/fig-2-1.Byvp-Alz_Z28pH46.webp"><figcaption>Why the pieces must overlap: (a) a plain split misses the rings on its boundaries, (b) overlapping pieces catch them all, (c) the overlap must be at least the width of the ring. From Mukut, Roy and Goudeli, Computer Physics Communications (2022).</figcaption></figure>
+<p>A <em>Sanity Check</em> mode searches the whole box without splitting it. It works as a built-in cross-check, and as the simpler option for small systems, up to roughly 700 carbon atoms depending on how connected they are.</p>
+<p>For fringes, each ring gets a center and a direction perpendicular to its plane. Two rings form a fringe when their centers are 3 to 6 Å apart and their planes are parallel to within 10°. The spacings go into a histogram, and a Gaussian kernel density estimate gives the smooth curve.</p>
+<h2 id="does-it-count-correctly">Does it count correctly?</h2>
+<p>The code ships with test files where the answer is known. Two were built by hand with a set number of rings: one with 58 carbon atoms (4 five-, 8 six- and 1 seven-membered ring) and one with 110 (5, 7 and 2). The third is a 760-atom snapshot from a real simulation, with its rings counted by hand (14, 20 and 6). MAFIA-MD found exactly those counts in all three, with and without splitting the box.</p>
+<figure class="fig"><img alt="Three windows of drawn molecules: fused five-, six- and seven-membered rings extracted from the two hand-built test files and from the real simulation snapshot" loading="lazy" decoding="async" width="1360" height="768" src="/_astro/fig-2-6.HvCfGZEj_ZCW4MR.webp"><figcaption>The ring-containing molecules MAFIA-MD extracted from the three test files. From Mukut, Roy and Goudeli, Computer Physics Communications (2022).</figcaption></figure>
+<p>It is quick on ordinary hardware. On a laptop with a 2.3 GHz Core i5, ring detection took 0.2 seconds for the smallest test file and about 5 seconds for a 1,769-atom cluster. About two-thirds of the run time goes into the loop search, which depends on how interconnected the carbon network is, so very dense clusters can take much longer: from seconds to a few hours per file. The run times for the test files, from the paper:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Atoms</th>
+<th>Ring detection</th>
+<th>Chemical analysis</th>
+<th>Fringe spacing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fabricated.xyz</td>
+<td>58 C, 96 H</td>
+<td>0.21 s</td>
+<td>0.02 s</td>
+<td>–</td>
+</tr>
+<tr>
+<td>fabricated2.xyz</td>
+<td>110 C, 190 H</td>
+<td>0.25 s</td>
+<td>0.03 s</td>
+<td>–</td>
+</tr>
+<tr>
+<td>realmd.xyz</td>
+<td>559 C, 201 H</td>
+<td>1.61 s</td>
+<td>0.09 s</td>
+<td>–</td>
+</tr>
+<tr>
+<td>1769atoms.xyz</td>
+<td>1,256 C, 513 H</td>
+<td>5.02 s</td>
+<td>1.57 s</td>
+<td>1.09 s</td>
+</tr>
+</tbody>
+</table>
+<h2 id="fringes-in-a-soot-like-cluster">Fringes in a soot-like cluster</h2>
+<p>In the microscope, fringes are the dark, line-like patterns that the internal structure of a soot particle produces in high-resolution TEM images. They are described by their length, their spacing and their tortuosity (how much they curve), and each says something about how reactive the soot is. Short fringes have more free edges, where the reactive atoms sit. Widely spaced ones leave room for oxygen to get in. Strongly curved ones are strained and break more easily. MAFIA-MD measures the spacing in a simulation, so it can be compared directly with images of real soot.</p>
+<figure class="fig"><img alt="Top: a high-resolution TEM image of soot, a zoomed region full of wavy dark lines, and the same lines extracted as black segments by image processing. Below: four sketches of fringe patterns, labeled short fringes with narrow spacing and low tortuosity, short with wide spacing, long with narrow spacing, and short with narrow spacing and high tortuosity" loading="lazy" decoding="async" width="1360" height="707" src="/_astro/fig-2-2.BnAvTJ5V_1moY2r.webp"><figcaption>Fringes in a high-resolution TEM image of soot (an illustrative example) and the features used to describe them: length, spacing and tortuosity. From Mukut, Roy and Goudeli, Computer Physics Communications (2022).</figcaption></figure>
+<p>The second example is that 1,769-atom cluster, with 1,256 carbon atoms. MAFIA-MD found 103 six-, 42 five- and 54 seven-membered rings, with about 59% of the carbon in rings, and then measured the spacing between parallel pairs of rings.</p>
+<figure class="fig wide"><img alt="Left: the interface with its parameters and the ring and fringe log. Below: a histogram of fringe spacing between 3 and 6 angstrom with a smooth density curve peaking near 5 angstrom, and a plot of the rings inside the cluster" loading="lazy" decoding="async" width="1840" height="1528" src="/_astro/fig-2-7.PMa7_NGx_1RuVBB.webp"><figcaption>Fringe mode: (a) the interface and its log, (b) the fringe-spacing histogram with its density curve, and the rings inside the cluster. From Mukut, Roy and Goudeli, Computer Physics Communications (2022).</figcaption></figure>
+<p>The statistics only mean something when the cluster is large enough to hold many fringes, so this mode is for particles rather than single molecules.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li><strong>Carbon and hydrogen only</strong> for now. Nitrogen, oxygen and sulfur are planned.</li>
+<li><strong>Rings of five to seven carbons.</strong> The framework for larger and nested rings is in the code but not switched on.</li>
+<li><strong>Serial.</strong> The pieces of the box are independent of each other, so the loop search can be parallelized; that is the next step.</li>
+<li><strong>Fringe statistics need large clusters</strong>, as above.</li>
+</ul>
+<h2 id="get-it">Get it</h2>
+<p>MAFIA-MD is open source under the MIT license. The code is on <a href="https://github.com/comp-comb/MAFIA-MD">GitHub</a>, and the published version is archived in the <a href="https://doi.org/10.17632/s7dsk553fh.1">CPC Program Library</a>. It runs on Windows, macOS and Linux with conda:</p>
+<pre class="astro-code github-light" style="background-color:#fff;color:#24292e; overflow-x: auto;" tabindex="0" data-language="sh"><code><span class="line"><span style="color:#6F42C1">git</span><span style="color:#032F62"> clone</span><span style="color:#032F62"> https://github.com/comp-comb/MAFIA-MD.git</span></span>
+<span class="line"><span style="color:#005CC5">cd</span><span style="color:#032F62"> MAFIA-MD</span></span>
+<span class="line"><span style="color:#6F42C1">make</span><span style="color:#6A737D">                       # Linux and macOS (Windows: conda env create -f requirements.yml -p MAFIAMD)</span></span>
+<span class="line"><span style="color:#6F42C1">conda</span><span style="color:#032F62"> activate</span><span style="color:#032F62"> ./MAFIAMD</span></span>
+<span class="line"><span style="color:#6F42C1">python</span><span style="color:#032F62"> mafiamd.py</span><span style="color:#6A737D">          # opens the interface</span></span></code></pre>
+<p>If MAFIA-MD helps your work, please cite the paper: K. M. Mukut, S. Roy and E. Goudeli, “Molecular arrangement and fringe identification and analysis from molecular dynamics (MAFIA-MD),” <em>Computer Physics Communications</em> 276, 108325 (2022), <a href="https://doi.org/10.1016/j.cpc.2022.108325">doi:10.1016/j.cpc.2022.108325</a>. The BibTeX entry is on the <a href="/publications">Publications</a> page.</p>
+</div><footer class="foot" data-astro-cid-zg7dkzxc><nav class="adj" aria-label="More posts" data-astro-cid-zg7dkzxc><a href="/blog/stereofractanalyzer" rel="prev" data-astro-cid-zg7dkzxc><span class="mono" data-astro-cid-zg7dkzxc>Newer</span><span class="t" data-astro-cid-zg7dkzxc>StereoFractAnalyzer: measuring how rough a surface really is</span></a><span data-astro-cid-zg7dkzxc></span></nav><p data-astro-cid-zg7dkzxc><a class="all" href="/blog" data-astro-cid-zg7dkzxc>All posts →</a></p></footer></article></main><footer class="site"><div class="in"><div class="mono">Contact</div><a class="mail" href="mailto:kmukut@umn.edu">kmukut@umn.edu</a><div class="links"><a href="https://scholar.google.com/citations?user=Jloes5MAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Khaled_Mukut">ResearchGate</a><a href="https://orcid.org/0000-0001-8378-5699">ORCID</a><a href="https://github.com/kmmukut">GitHub</a><a href="https://www.linkedin.com/in/kmmukut/">LinkedIn</a><span class="aff">Dept. of Mechanical Engineering · University of Minnesota Twin Cities</span></div></div></footer></body></html>

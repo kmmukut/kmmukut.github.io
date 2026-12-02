@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 338" width="520" height="338" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">What LowMachReact-Hex can model</title>
+<desc id="d">Seven rows. Flow: low-Mach, incompressible and pressure-based compressible modes. Chemistry: detailed kinetics through Cantera or PelePhysics. Species: many species, with Soret diffusion. Radiation: P1 and discrete ordinates. Turbulence: LES, RANS and wall models. Meshes: hexahedral and body-fitted grids. Robustness: adaptive steps, rollback and restarts.</desc>
+<rect width="520" height="338" fill="#ffffff"/>
+<g stroke="#d9d9d4" stroke-width="1">
+<line x1="24" y1="16" x2="496" y2="16"/>
+<line x1="24" y1="62" x2="496" y2="62"/>
+<line x1="24" y1="108" x2="496" y2="108"/>
+<line x1="24" y1="154" x2="496" y2="154"/>
+<line x1="24" y1="200" x2="496" y2="200"/>
+<line x1="24" y1="246" x2="496" y2="246"/>
+<line x1="24" y1="292" x2="496" y2="292"/>
+<line x1="24" y1="337" x2="496" y2="337"/>
+</g>
+<g font-size="13" fill="#555a60" font-weight="500" letter-spacing="1.2">
+<text x="24" y="45">FLOW</text>
+<text x="24" y="91">CHEMISTRY</text>
+<text x="24" y="137">SPECIES</text>
+<text x="24" y="183">RADIATION</text>
+<text x="24" y="229">TURBULENCE</text>
+<text x="24" y="275">MESHES</text>
+<text x="24" y="321">ROBUSTNESS</text>
+</g>
+<g font-size="18" fill="#111315" font-weight="400">
+<text x="160" y="46">Low-Mach, incompressible, compressible</text>
+<text x="160" y="92">Cantera or PelePhysics chemistry</text>
+<text x="160" y="138">Many species, Soret diffusion</text>
+<text x="160" y="184">P1 and discrete ordinates</text>
+<text x="160" y="230">LES, RANS and wall models</text>
+<text x="160" y="276">Hexahedral and body-fitted grids</text>
+<text x="160" y="322">Adaptive steps, rollback, restarts</text>
+</g>
+</svg>

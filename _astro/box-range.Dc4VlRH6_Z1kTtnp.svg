@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">How the chosen box sizes change the estimate for the Koch curve</title>
+<desc id="d">Box counts for the Koch curve image, from boxes of 512 pixels down to 1 pixel, on log-log axes. The package's default fit over all box sizes gives a slope of 1.18; fitting only boxes from 2 to 128 pixels gives 1.23. The exact value is 1.26. The largest boxes scatter because only a handful of them touch the curve.</desc>
+<rect width="520" height="400" fill="#ffffff"/>
+<rect x="170.3" y="20" width="270.1" height="310" fill="#7a0019" fill-opacity="0.07"/>
+<line x1="80.3" y1="20" x2="80.3" y2="330" stroke="#d9d9d4"/>
+<text x="80.3" y="352" font-size="16" fill="#555a60" text-anchor="middle">512</text>
+<line x1="170.3" y1="20" x2="170.3" y2="330" stroke="#d9d9d4"/>
+<text x="170.3" y="352" font-size="16" fill="#555a60" text-anchor="middle">128</text>
+<line x1="260.4" y1="20" x2="260.4" y2="330" stroke="#d9d9d4"/>
+<text x="260.4" y="352" font-size="16" fill="#555a60" text-anchor="middle">32</text>
+<line x1="350.4" y1="20" x2="350.4" y2="330" stroke="#d9d9d4"/>
+<text x="350.4" y="352" font-size="16" fill="#555a60" text-anchor="middle">8</text>
+<line x1="440.5" y1="20" x2="440.5" y2="330" stroke="#d9d9d4"/>
+<text x="440.5" y="352" font-size="16" fill="#555a60" text-anchor="middle">2</text>
+<line x1="485.5" y1="20" x2="485.5" y2="330" stroke="#d9d9d4"/>
+<text x="485.5" y="352" font-size="16" fill="#555a60" text-anchor="middle">1</text>
+<line x1="70" y1="269.8" x2="500" y2="269.8" stroke="#d9d9d4"/>
+<text x="62" y="274.8" font-size="16" fill="#555a60" text-anchor="end">10</text>
+<line x1="70" y1="183.8" x2="500" y2="183.8" stroke="#d9d9d4"/>
+<text x="62" y="188.8" font-size="16" fill="#555a60" text-anchor="end">100</text>
+<line x1="70" y1="97.7" x2="500" y2="97.7" stroke="#d9d9d4"/>
+<text x="62" y="102.7" font-size="16" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="70" y1="330" x2="500" y2="330" stroke="#111315"/><line x1="70" y1="20" x2="70" y2="330" stroke="#111315"/>
+<text x="285.0" y="378" font-size="17" fill="#555a60" text-anchor="middle">box size (pixels), smaller to the right</text>
+<text transform="translate(18,175.0) rotate(-90)" font-size="17" fill="#555a60" text-anchor="middle">boxes touched</text>
+<line x1="80.2" y1="309.8" x2="485.5" y2="34.0" stroke="#555a60" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="170.3" y1="251.3" x2="440.5" y2="59.7" stroke="#7a0019" stroke-width="2" />
+<circle cx="80.2" cy="304.1" r="3.6" fill="#111315"/>
+<circle cx="94.3" cy="314.8" r="3.6" fill="#111315"/>
+<circle cx="108.2" cy="283.2" r="3.6" fill="#111315"/>
+<circle cx="122.1" cy="288.9" r="3.6" fill="#111315"/>
+<circle cx="136.1" cy="266.3" r="3.6" fill="#111315"/>
+<circle cx="150.0" cy="257.3" r="3.6" fill="#111315"/>
+<circle cx="164.1" cy="252.3" r="3.6" fill="#111315"/>
+<circle cx="177.9" cy="247.9" r="3.6" fill="#111315"/>
+<circle cx="191.8" cy="235.6" r="3.6" fill="#111315"/>
+<circle cx="205.9" cy="224.1" r="3.6" fill="#111315"/>
+<circle cx="219.6" cy="223.0" r="3.6" fill="#111315"/>
+<circle cx="232.7" cy="211.2" r="3.6" fill="#111315"/>
+<circle cx="247.5" cy="193.6" r="3.6" fill="#111315"/>
+<circle cx="260.4" cy="187.7" r="3.6" fill="#111315"/>
+<circle cx="273.9" cy="176.4" r="3.6" fill="#111315"/>
+<circle cx="287.8" cy="162.9" r="3.6" fill="#111315"/>
+<circle cx="301.5" cy="155.5" r="3.6" fill="#111315"/>
+<circle cx="314.1" cy="146.8" r="3.6" fill="#111315"/>
+<circle cx="329.8" cy="135.5" r="3.6" fill="#111315"/>
+<circle cx="342.8" cy="128.2" r="3.6" fill="#111315"/>
+<circle cx="359.1" cy="115.2" r="3.6" fill="#111315"/>
+<circle cx="369.1" cy="111.2" r="3.6" fill="#111315"/>
+<circle cx="381.0" cy="101.0" r="3.6" fill="#111315"/>
+<circle cx="395.5" cy="92.4" r="3.6" fill="#111315"/>
+<circle cx="414.1" cy="80.8" r="3.6" fill="#111315"/>
+<circle cx="440.5" cy="60.8" r="3.6" fill="#111315"/>
+<circle cx="485.5" cy="39.3" r="3.6" fill="#111315"/>
+<text x="176.3" y="42" font-size="17" fill="#7a0019" font-weight="600">boxes 2–128 px: 1.23</text>
+<text x="82" y="132.0" font-size="17" fill="#555a60">all sizes (default): 1.18</text>
+<text x="82" y="154.0" font-size="17" fill="#555a60">exact: 1.26</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" width="520" height="470" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">How MAFIA-MD works</title>
+<desc id="d">Five steps from top to bottom: input, trajectory snapshots with atom positions only and no bond files; prepare, carbon atoms only, hydrogen set aside for the ring search; split, overlapping subdomains with an 8 angstrom span and duplicate rings removed; connect, a bond graph of carbon pairs 1.2 to 1.8 angstrom apart; find, 5-, 6- and 7-membered rings with Johnson's algorithm. Three outputs follow: ring statistics (counts, C/H ratio, aromatic share), molecules (SMILES and SDF), and fringes (a spacing histogram).</desc>
+<rect width="520" height="470" fill="#ffffff"/>
+<line x1="122" y1="36" x2="122" y2="316" stroke="#d9d9d4" stroke-width="2"/>
+<g font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">
+<text x="102" y="42">INPUT</text>
+<text x="102" y="112">PREPARE</text>
+<text x="102" y="182">SPLIT</text>
+<text x="102" y="252">CONNECT</text>
+<text x="102" y="322">FIND</text>
+</g>
+<circle cx="122" cy="36" r="7" fill="#ffffff" stroke="#111315" stroke-width="1.6"/>
+<g fill="#7a0019">
+<circle cx="122" cy="106" r="7"/>
+<circle cx="122" cy="176" r="7"/>
+<circle cx="122" cy="246" r="7"/>
+<circle cx="122" cy="316" r="7"/>
+</g>
+<g font-size="20" fill="#111315" font-weight="600">
+<text x="144" y="43">Trajectory snapshots</text>
+<text x="144" y="113">Carbon atoms only</text>
+<text x="144" y="183">Overlapping subdomains</text>
+<text x="144" y="253">Bond graph</text>
+<text x="144" y="323">Rings</text>
+</g>
+<g font-size="18" fill="#555a60" font-weight="400">
+<text x="144" y="67">Atom positions (.xyz); no bond files</text>
+<text x="144" y="137">Hydrogen set aside for the ring search</text>
+<text x="144" y="207">8 Å span; duplicate rings removed</text>
+<text x="144" y="277">C–C pairs 1.2 to 1.8 Å apart</text>
+<text x="144" y="347">5-, 6-, 7-membered (Johnson's algorithm)</text>
+</g>
+<g stroke="#111315" stroke-width="1.5" fill="none">
+<line x1="122" y1="323" x2="122" y2="366"/>
+<line x1="100" y1="366" x2="420" y2="366"/>
+<line x1="100" y1="366" x2="100" y2="380"/>
+<line x1="260" y1="366" x2="260" y2="380"/>
+<line x1="420" y1="366" x2="420" y2="380"/>
+</g>
+<g fill="#ffffff" stroke="#111315" stroke-width="1.5">
+<rect x="24" y="380" width="152" height="76" rx="6"/>
+<rect x="184" y="380" width="152" height="76" rx="6"/>
+<rect x="344" y="380" width="152" height="76" rx="6"/>
+</g>
+<g font-size="18" fill="#111315" font-weight="600" text-anchor="middle">
+<text x="100" y="406">Ring statistics</text>
+<text x="260" y="406">Molecules</text>
+<text x="420" y="406">Fringes</text>
+</g>
+<g font-size="16" fill="#555a60" text-anchor="middle">
+<text x="100" y="428">counts, C/H ratio,</text>
+<text x="100" y="446">aromatic share</text>
+<text x="260" y="428">SMILES and SDF</text>
+<text x="260" y="446">for chemistry tools</text>
+<text x="420" y="428">spacing histogram</text>
+<text x="420" y="446">to compare with TEM</text>
+</g>
+</svg>
