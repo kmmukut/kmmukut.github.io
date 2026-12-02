@@ -2,9 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kmmukut.pages.dev/</loc></url>
   <url><loc>https://kmmukut.pages.dev/blog</loc></url>
+  <url><loc>https://kmmukut.pages.dev/blog/homelab</loc></url>
   <url><loc>https://kmmukut.pages.dev/blog/how-soot-is-born</loc></url>
+  <url><loc>https://kmmukut.pages.dev/blog/tag/homelab</loc></url>
   <url><loc>https://kmmukut.pages.dev/blog/tag/molecular-dynamics</loc></url>
+  <url><loc>https://kmmukut.pages.dev/blog/tag/networking</loc></url>
   <url><loc>https://kmmukut.pages.dev/blog/tag/research</loc></url>
+  <url><loc>https://kmmukut.pages.dev/blog/tag/self-hosting</loc></url>
   <url><loc>https://kmmukut.pages.dev/blog/tag/soot</loc></url>
   <url><loc>https://kmmukut.pages.dev/contact</loc></url>
   <url><loc>https://kmmukut.pages.dev/cv</loc></url>
