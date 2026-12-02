@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 368" width="520" height="368" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
 <title id="t">How a time-based one-time password is made</title>
-<desc id="d">Inside a dashed boundary labelled inside your browser, four steps from top to bottom: your secret key, the Base32 text from a service's two-factor setup; the current time, counted in 30-second steps; HMAC-SHA-1 of the key and the time step, computed with the browser's Web Crypto; and six digits, a new code every 30 seconds. Nothing is stored or sent.</desc>
+<desc id="d">Inside a dashed boundary labelled inside your browser, four steps from top to bottom: your secret key, the Base32 text from a service's two-factor setup; the current time, counted in 30-second steps; HMAC-SHA-1 of the key and the time step, computed with the browser's Web Crypto; and six digits, a new code every 30 seconds. The key is never stored or sent.</desc>
 <rect width="520" height="368" fill="#ffffff"/>
 <rect x="16" y="16" width="488" height="336" rx="10" fill="none" stroke="#7a0019" stroke-width="1.5" stroke-dasharray="6 5"/>
 <text x="36" y="44" font-size="13" fill="#7a0019" font-weight="500" letter-spacing="1.2">INSIDE YOUR BROWSER</text>
-<text x="484" y="44" font-size="13" fill="#7a0019" font-weight="500" letter-spacing="1.2" text-anchor="end">NOTHING STORED OR SENT</text>
+<text x="484" y="44" font-size="13" fill="#7a0019" font-weight="500" letter-spacing="1.2" text-anchor="end">KEY NEVER STORED OR SENT</text>
 <line x1="122" y1="86" x2="122" y2="296" stroke="#d9d9d4" stroke-width="2"/>
 <g font-size="13" fill="#555a60" text-anchor="end" font-weight="500" letter-spacing="1.2">
 <text x="102" y="92">KEY</text>
