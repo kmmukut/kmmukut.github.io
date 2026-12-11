@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">Rings found against the span of the pieces</title>
+<desc id="d">The number of the snapshot's 40 rings MAFIA-MD finds when the pieces have a span of 3 to 10 angstrom, neighbouring pieces overlapping by half a span: 3: 5, 3.5: 15, 4: 24, 4.5: 32, 5: 37, 5.5: 40, 6: 40, 6.5: 40, 7: 40, 7.5: 40, 8: 40, 8.5: 40, 9: 40, 9.5: 40, 10: 40. From 5.5 angstrom all 40 are found here. From 6.44 angstrom it is guaranteed, because the overlap is then at least the widest ring, 3.22 angstrom along one axis. The default span is 8 angstrom.</desc>
+<rect width="520" height="260" fill="#ffffff"/>
+<rect x="270.8" y="30" width="235.2" height="178" fill="#7a0019" fill-opacity="0.07"/>
+<line x1="44" x2="506" y1="208.0" y2="208.0" stroke="#d9d9d4"/>
+<text x="36.0" y="213.0" font-size="15" fill="#555a60" text-anchor="end">0</text>
+<line x1="44" x2="506" y1="163.5" y2="163.5" stroke="#d9d9d4"/>
+<text x="36.0" y="168.5" font-size="15" fill="#555a60" text-anchor="end">10</text>
+<line x1="44" x2="506" y1="119.0" y2="119.0" stroke="#d9d9d4"/>
+<text x="36.0" y="124.0" font-size="15" fill="#555a60" text-anchor="end">20</text>
+<line x1="44" x2="506" y1="74.5" y2="74.5" stroke="#d9d9d4"/>
+<text x="36.0" y="79.5" font-size="15" fill="#555a60" text-anchor="end">30</text>
+<line x1="44" x2="506" y1="30.0" y2="30.0" stroke="#d9d9d4"/>
+<text x="36.0" y="35.0" font-size="15" fill="#555a60" text-anchor="end">40</text>
+<text x="501.0" y="178.0" font-size="15" fill="#555a60" text-anchor="end">guaranteed</text>
+<line x1="374.0" x2="374.0" y1="30" y2="208" stroke="#555a60" stroke-dasharray="4 4"/>
+<text x="379.0" y="200.0" font-size="15" fill="#555a60" text-anchor="start">default</text>
+<polyline points="44.0,185.8 77.0,141.2 110.0,101.2 143.0,65.6 176.0,43.3 209.0,30.0 242.0,30.0 275.0,30.0 308.0,30.0 341.0,30.0 374.0,30.0 407.0,30.0 440.0,30.0 473.0,30.0 506.0,30.0" fill="none" stroke="#111315" stroke-width="1.4"/>
+<circle cx="44.0" cy="185.8" r="3.6" fill="#111315"/>
+<circle cx="77.0" cy="141.2" r="3.6" fill="#111315"/>
+<circle cx="110.0" cy="101.2" r="3.6" fill="#111315"/>
+<circle cx="143.0" cy="65.6" r="3.6" fill="#111315"/>
+<circle cx="176.0" cy="43.3" r="3.6" fill="#111315"/>
+<circle cx="209.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="242.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="275.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="308.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="341.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="374.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="407.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="440.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="473.0" cy="30.0" r="3.6" fill="#111315"/>
+<circle cx="506.0" cy="30.0" r="3.6" fill="#111315"/>
+<line x1="44" x2="506" y1="208" y2="208" stroke="#111315" stroke-width="1.2"/><line x1="44" x2="44" y1="30" y2="208" stroke="#111315" stroke-width="1.2"/>
+<text x="44.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">3</text>
+<text x="110.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">4</text>
+<text x="176.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">5</text>
+<text x="242.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">6</text>
+<text x="308.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">7</text>
+<text x="374.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">8</text>
+<text x="440.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">9</text>
+<text x="506.0" y="228.0" font-size="15" fill="#555a60" text-anchor="middle">10</text>
+<text x="506.0" y="254.0" font-size="15" fill="#555a60" text-anchor="end">span of the pieces (Å)</text>
+<text x="44.0" y="18.0" font-size="15" fill="#555a60" text-anchor="start">rings found, of 40</text>
+</svg>

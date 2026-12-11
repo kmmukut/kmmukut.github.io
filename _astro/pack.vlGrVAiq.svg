@@ -1,0 +1,413 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 546" width="520" height="546" role="img" aria-labelledby="t d" font-family="Newsreader, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">
+<title id="t">Tries per molecule when packing at five densities</title>
+<desc id="d">How many tries PyPack needed for each of the 65 molecules of the post's mixture (20 methane, 15 oxygen, 2 n-heptane, 28 acetylene, in that order), on a log scale up to the limit of 2,000, in one run at each of five densities. 0.1 g/cm³, box 30.63 Å: 69 tries for 65 molecules. 0.5 g/cm³, box 17.91 Å: 99 tries for 65 molecules. 1 g/cm³, box 14.22 Å: 321 tries for 65 molecules. 1.4 g/cm³, box 12.71 Å: 1,267 tries for 65 molecules. 1.8 g/cm³, box 11.69 Å: n-heptane not placed in 2,000 tries. then box 14.03 Å, 20% larger: 182 tries for 65 molecules. The denser the box, the more tries the last molecules need; at 1.8 g/cm³ the box has to grow.</desc>
+<rect width="520" height="546" fill="#ffffff"/>
+<text x="52.0" y="18.0" font-size="15" fill="#555a60" text-anchor="start">tries per molecule (log scale), one run per density</text>
+<text x="52.0" y="46.0" font-size="15" fill="#111315" text-anchor="start">0.1 g/cm³, box 30.63 Å: 69 tries for 65 molecules</text>
+<line x1="52" x2="506" y1="98.0" y2="98.0" stroke="#d9d9d4"/>
+<text x="44.0" y="103.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="58.0" y2="58.0" stroke="#d9d9d4"/>
+<text x="44.0" y="63.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="54.0" y2="54.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="94.0" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="313.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="320.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="327.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="334.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="341.9" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="348.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="355.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="362.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="369.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="376.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="383.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="390.8" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="397.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="404.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="411.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="418.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="425.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="432.7" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="439.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="446.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="453.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="460.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="467.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="474.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="481.6" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="488.5" cy="98.0" r="2.8" fill="#111315"/>
+<circle cx="495.5" cy="91.6" r="2.8" fill="#111315"/>
+<circle cx="502.5" cy="94.0" r="2.8" fill="#111315"/>
+<text x="52.0" y="124.0" font-size="15" fill="#111315" text-anchor="start">0.5 g/cm³, box 17.91 Å: 99 tries for 65 molecules</text>
+<line x1="52" x2="506" y1="176.0" y2="176.0" stroke="#d9d9d4"/>
+<text x="44.0" y="181.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="136.0" y2="136.0" stroke="#d9d9d4"/>
+<text x="44.0" y="141.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="132.0" y2="132.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="162.1" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="169.6" r="2.8" fill="#111315"/>
+<circle cx="313.9" cy="168.0" r="2.8" fill="#111315"/>
+<circle cx="320.9" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="327.9" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="334.9" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="341.9" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="348.8" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="355.8" cy="168.0" r="2.8" fill="#111315"/>
+<circle cx="362.8" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="369.8" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="376.8" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="383.8" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="390.8" cy="169.6" r="2.8" fill="#111315"/>
+<circle cx="397.7" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="404.7" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="411.7" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="418.7" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="425.7" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="432.7" cy="172.0" r="2.8" fill="#111315"/>
+<circle cx="439.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="446.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="453.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="460.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="467.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="474.6" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="481.6" cy="169.6" r="2.8" fill="#111315"/>
+<circle cx="488.5" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="495.5" cy="176.0" r="2.8" fill="#111315"/>
+<circle cx="502.5" cy="165.6" r="2.8" fill="#111315"/>
+<text x="52.0" y="202.0" font-size="15" fill="#111315" text-anchor="start">1 g/cm³, box 14.22 Å: 321 tries for 65 molecules</text>
+<line x1="52" x2="506" y1="254.0" y2="254.0" stroke="#d9d9d4"/>
+<text x="44.0" y="259.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="214.0" y2="214.0" stroke="#d9d9d4"/>
+<text x="44.0" y="219.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="210.0" y2="210.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="246.0" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="225.2" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="235.4" r="2.8" fill="#111315"/>
+<circle cx="313.9" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="320.9" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="327.9" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="334.9" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="341.9" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="348.8" cy="247.6" r="2.8" fill="#111315"/>
+<circle cx="355.8" cy="242.7" r="2.8" fill="#111315"/>
+<circle cx="362.8" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="369.8" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="376.8" cy="242.0" r="2.8" fill="#111315"/>
+<circle cx="383.8" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="390.8" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="397.7" cy="247.6" r="2.8" fill="#111315"/>
+<circle cx="404.7" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="411.7" cy="242.0" r="2.8" fill="#111315"/>
+<circle cx="418.7" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="425.7" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="432.7" cy="246.0" r="2.8" fill="#111315"/>
+<circle cx="439.6" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="446.6" cy="250.0" r="2.8" fill="#111315"/>
+<circle cx="453.6" cy="240.7" r="2.8" fill="#111315"/>
+<circle cx="460.6" cy="241.3" r="2.8" fill="#111315"/>
+<circle cx="467.6" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="474.6" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="481.6" cy="254.0" r="2.8" fill="#111315"/>
+<circle cx="488.5" cy="246.0" r="2.8" fill="#111315"/>
+<circle cx="495.5" cy="242.7" r="2.8" fill="#111315"/>
+<circle cx="502.5" cy="236.7" r="2.8" fill="#111315"/>
+<text x="52.0" y="280.0" font-size="15" fill="#111315" text-anchor="start">1.4 g/cm³, box 12.71 Å: 1,267 tries for 65 molecules</text>
+<line x1="52" x2="506" y1="332.0" y2="332.0" stroke="#d9d9d4"/>
+<text x="44.0" y="337.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="292.0" y2="292.0" stroke="#d9d9d4"/>
+<text x="44.0" y="297.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="288.0" y2="288.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="322.7" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="322.7" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="306.8" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="292.4" r="2.8" fill="#111315"/>
+<circle cx="313.9" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="320.9" cy="322.7" r="2.8" fill="#111315"/>
+<circle cx="327.9" cy="325.6" r="2.8" fill="#111315"/>
+<circle cx="334.9" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="341.9" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="348.8" cy="324.0" r="2.8" fill="#111315"/>
+<circle cx="355.8" cy="320.7" r="2.8" fill="#111315"/>
+<circle cx="362.8" cy="317.2" r="2.8" fill="#111315"/>
+<circle cx="369.8" cy="318.1" r="2.8" fill="#111315"/>
+<circle cx="376.8" cy="324.0" r="2.8" fill="#111315"/>
+<circle cx="383.8" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="390.8" cy="317.6" r="2.8" fill="#111315"/>
+<circle cx="397.7" cy="316.7" r="2.8" fill="#111315"/>
+<circle cx="404.7" cy="324.0" r="2.8" fill="#111315"/>
+<circle cx="411.7" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="418.7" cy="332.0" r="2.8" fill="#111315"/>
+<circle cx="425.7" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="432.7" cy="315.3" r="2.8" fill="#111315"/>
+<circle cx="439.6" cy="321.6" r="2.8" fill="#111315"/>
+<circle cx="446.6" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="453.6" cy="322.7" r="2.8" fill="#111315"/>
+<circle cx="460.6" cy="324.0" r="2.8" fill="#111315"/>
+<circle cx="467.6" cy="321.6" r="2.8" fill="#111315"/>
+<circle cx="474.6" cy="320.7" r="2.8" fill="#111315"/>
+<circle cx="481.6" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="488.5" cy="311.4" r="2.8" fill="#111315"/>
+<circle cx="495.5" cy="328.0" r="2.8" fill="#111315"/>
+<circle cx="502.5" cy="314.4" r="2.8" fill="#111315"/>
+<text x="52.0" y="358.0" font-size="15" fill="#111315" text-anchor="start">1.8 g/cm³, box 11.69 Å: n-heptane not placed in 2,000 tries</text>
+<line x1="52" x2="506" y1="410.0" y2="410.0" stroke="#d9d9d4"/>
+<text x="44.0" y="415.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="370.0" y2="370.0" stroke="#d9d9d4"/>
+<text x="44.0" y="375.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="366.0" y2="366.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="403.6" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="403.6" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="397.3" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="406.0" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="396.1" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="410.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="399.6" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="368.5" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="366.0" r="2.8" fill="#7a0019"/>
+<text x="52.0" y="436.0" font-size="15" fill="#111315" text-anchor="start">then box 14.03 Å, 20% larger: 182 tries for 65 molecules</text>
+<line x1="52" x2="506" y1="488.0" y2="488.0" stroke="#d9d9d4"/>
+<text x="44.0" y="493.0" font-size="15" fill="#555a60" text-anchor="end">1</text>
+<line x1="52" x2="506" y1="448.0" y2="448.0" stroke="#d9d9d4"/>
+<text x="44.0" y="453.0" font-size="15" fill="#555a60" text-anchor="end">1,000</text>
+<line x1="52" x2="506" y1="444.0" y2="444.0" stroke="#7a0019" stroke-dasharray="6 5"/>
+<circle cx="55.5" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="62.5" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="69.5" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="76.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="83.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="90.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="97.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="104.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="111.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="118.4" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="125.3" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="132.3" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="139.3" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="146.3" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="153.3" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="160.3" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="167.2" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="174.2" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="181.2" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="188.2" cy="480.0" r="2.8" fill="#111315"/>
+<circle cx="195.2" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="202.2" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="209.2" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="216.1" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="223.1" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="230.1" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="237.1" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="244.1" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="251.1" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="258.0" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="265.0" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="272.0" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="279.0" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="286.0" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="293.0" cy="481.6" r="2.8" fill="#111315"/>
+<circle cx="300.0" cy="472.0" r="2.8" fill="#111315"/>
+<circle cx="306.9" cy="466.4" r="2.8" fill="#111315"/>
+<circle cx="313.9" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="320.9" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="327.9" cy="478.7" r="2.8" fill="#111315"/>
+<circle cx="334.9" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="341.9" cy="476.0" r="2.8" fill="#111315"/>
+<circle cx="348.8" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="355.8" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="362.8" cy="480.0" r="2.8" fill="#111315"/>
+<circle cx="369.8" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="376.8" cy="481.6" r="2.8" fill="#111315"/>
+<circle cx="383.8" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="390.8" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="397.7" cy="481.6" r="2.8" fill="#111315"/>
+<circle cx="404.7" cy="480.0" r="2.8" fill="#111315"/>
+<circle cx="411.7" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="418.7" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="425.7" cy="478.7" r="2.8" fill="#111315"/>
+<circle cx="432.7" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="439.6" cy="475.3" r="2.8" fill="#111315"/>
+<circle cx="446.6" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="453.6" cy="481.6" r="2.8" fill="#111315"/>
+<circle cx="460.6" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="467.6" cy="477.6" r="2.8" fill="#111315"/>
+<circle cx="474.6" cy="480.0" r="2.8" fill="#111315"/>
+<circle cx="481.6" cy="488.0" r="2.8" fill="#111315"/>
+<circle cx="488.5" cy="481.6" r="2.8" fill="#111315"/>
+<circle cx="495.5" cy="484.0" r="2.8" fill="#111315"/>
+<circle cx="502.5" cy="488.0" r="2.8" fill="#111315"/>
+<line x1="52.0" x2="191.7" y1="496" y2="496" stroke="#111315"/>
+<text x="121.8" y="514.0" font-size="15" fill="#555a60" text-anchor="middle">methane</text>
+<line x1="191.7" x2="296.5" y1="496" y2="496" stroke="#111315"/>
+<text x="244.1" y="514.0" font-size="15" fill="#555a60" text-anchor="middle">oxygen</text>
+<line x1="296.5" x2="310.4" y1="496" y2="496" stroke="#111315"/>
+<text x="296.5" y="530.0" font-size="15" fill="#555a60" text-anchor="start">n-heptane</text>
+<line x1="310.4" x2="506.0" y1="496" y2="496" stroke="#111315"/>
+<text x="408.2" y="514.0" font-size="15" fill="#555a60" text-anchor="middle">acetylene</text>
+<text x="506.0" y="18.0" font-size="15" fill="#7a0019" text-anchor="end">dashed: the limit, 2,000</text>
+</svg>
